@@ -7,7 +7,7 @@ img{max-height:90px;border-radius:8px}button{background:#fff;color:#000;border:0
 <h1>Edit your site</h1><p>Change anything, then download config.js and replace the old one. Changes are lost if you close this page first.</p><div id="f"></div><button id="save">Download config.js</button>
 <script src="config.js"></script><script>
 function formatConfig(S){
-const G=[['1. BASICS',{name:'Full server name',short:'Short name (top left and footer)',logo:'Logo picture',discord:'Discord invite link',joinCode:'ER:LC join code',since:'Year started',uptime:'Uptime stat',members:'Discord member count'}],
+const G=[['1. BASICS',{name:'Full server name',short:'Short name (top left and footer)',logo:'Logo picture',discord:'Discord invite link',joinCode:'ER:LC join code',since:'Year started',uptime:'Uptime stat',members:'Discord member count',seasonalEffect:'Toggle and choose the seasonal website effect'}],
 ['2. HOME PAGE: top screen',{hero:'Big background picture',tagline:'Line under the server name',intro:'Large text that lights up on scroll'}],
 ['3. HOME PAGE: photo gallery',{gallery:'4 boxes, each: [picture, title, description]'}],
 ['4. HOME PAGE: banner and links',{banner:'Announcement picture, title and text',bannerButtons:'Each: [button text, link]',waysIntro:'Text under "Three ways in"',ways:'Each: [title, description, link]',socials:'Social links ("#" = not set yet)',handles:'Name shown under each social',story:'Closing text at the bottom'}],
@@ -16,7 +16,7 @@ const G=[['1. BASICS',{name:'Full server name',short:'Short name (top left and f
 ['7. PERKS PAGE',{perks:'Headings and free perk cards',ads:'Paid adverts. Leave "link" empty to send buyers to Discord. Remove all items to hide',giveaways:'Sponsored giveaways (works like adverts)',claim:'"How claiming works" box. Each step: [title, description]'}],
 ['8. PARTNERSHIP PAGE',{partner:'Your partner page. "logo" and "image" are pictures'}],
 ['9. FOOTER',{footerText:'Text under the logo',credit:'Extra credit line',links:'"Get involved" links'}],
-['10. LEGAL PAGES',{legalImage:'Top picture',updated:'Date last updated',terms:'Terms of Service. \\n starts a new numbered line',privacy:'Privacy Policy'}]];
+['10. LEGAL PAGES',{legalImage:'Top picture',updated:'Date last updated',legalUrls:'Official privacy and terms URLs',terms:'Terms of Service',privacy:'Privacy Policy'}]];
 const val=v=>{const one=JSON.stringify(v);if(one.length<90)return one;
  const inner=Array.isArray(v)?v.map(val):Object.entries(v).map(([k,x])=>JSON.stringify(k)+': '+val(x));
  const [a,b]=Array.isArray(v)?['[',']']:['{','}'];
@@ -39,6 +39,8 @@ function build(obj,box){for(const k of Object.keys(obj)){const v=obj[k],name=Arr
    add.onclick=()=>{v.push(structuredClone(v[v.length-1]));render()};del.onclick=()=>{if(v.length>1){v.pop();render()}}}
  }else{const l=el('label',box,name);
   if(isImg(k,v)||isImg('',v)){const pic=el('img',l);pic.src=v;pic.alt='';const i=el('input',l);i.type='file';i.accept='image/*';i.onchange=()=>i.files[0]&&shrink(i.files[0],u=>{obj[k]=u;pic.src=u})}
+  else if(typeof v==='boolean'){const t=el('input',l);t.type='checkbox';t.checked=v;t.onchange=()=>obj[k]=t.checked}
+  else if(typeof v==='number'){const t=el('input',l);t.type='number';t.value=v;t.oninput=()=>obj[k]=Number(t.value)}
   else{const t=el('textarea',l);t.rows=v.length>50?3:1;t.value=v;t.oninput=()=>obj[k]=t.value}}}}
 function render(){const open=[...root.querySelectorAll('details')].map(d=>d.open);root.textContent='';build(SITE,root);root.querySelectorAll('details').forEach((d,i)=>d.open=!!open[i])}
 render();
