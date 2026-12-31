@@ -3,8 +3,8 @@
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .row{display:grid;grid-template-columns:70px 1fr;gap:12px;padding:18px 0;border-bottom:1px solid #1c1c1c}.row.one{display:block}
 .big{height:auto;aspect-ratio:4/3;max-height:440px;width:100%;border-radius:18px;padding:14px}.big span{display:inline-block;background:#000a;border-radius:8px;padding:3px 10px;margin-right:6px;font-size:12px}
-.rise{opacity:0;translate:0 22px;transition:opacity .7s,translate .7s cubic-bezier(.2,.7,.2,1),scale .25s}.rise.in{opacity:1;translate:0}
-.card:active,.shot:active,.btn:active{scale:.97}.btn{transition:scale .2s,opacity .2s}.btn:hover{opacity:.85}
+ .rise{opacity:0;translate:0 22px;transition:opacity .7s,translate .7s cubic-bezier(.2,.7,.2,1)}.rise.in{opacity:1;translate:0}
+.btn{transition:opacity .2s}.btn:hover{opacity:.85}
 .tabs button{transition:background .3s,color .3s}
 details p{animation:drop .35s ease}@keyframes drop{from{opacity:0;translate:0 -8px}}
 .mark{font-size:clamp(70px,20vw,200px);font-weight:600;text-align:center;line-height:1;background:linear-gradient(#333,#000);-webkit-background-clip:text;color:transparent}
@@ -97,16 +97,7 @@ section{padding:36px 0}.hero{padding-bottom:32px}h2{font-size:28px}
 .post{max-width:616px;margin:auto}.post .card{margin:20px 0}.post>.btn{margin:0 8px 0 0}
 .post h3{margin:40px 0 8px;font-size:18px}
 
-/* Subtle scroll reveal: fade and lift both entering and leaving the viewport. */
-.rise{opacity:0;translate:0 16px;transition:opacity .65s ease,translate .65s cubic-bezier(.2,.7,.2,1);will-change:opacity,translate}
+/* Scroll reveal only: no cursor-following or hover-scale animation. */
+.rise{opacity:0;translate:0 16px;transition:opacity .7s ease,translate .7s cubic-bezier(.2,.7,.2,1);will-change:opacity,translate}
 .rise.in{opacity:1;translate:0 0}
-.hover-effect{transition:scale .22s ease,opacity .22s ease,filter .22s ease}
-@media(hover:hover) and (prefers-reduced-motion:no-preference){
-  .hover-effect:hover{scale:1.025}
-  .btn.hover-effect:hover{scale:1.035}
-  .pic.hover-effect:hover,.face.hover-effect:hover{scale:1.025}
-}
-@media(prefers-reduced-motion:reduce){
-  .rise{opacity:1;translate:0 0;transition:none;will-change:auto}
-  .hover-effect{transition:none}
-}
+@media(prefers-reduced-motion:reduce){.rise{opacity:1;translate:0 0;transition:none;will-change:auto}}
