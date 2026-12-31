@@ -13,7 +13,7 @@ You can upload JPG, PNG or WebP files. If you use a different extension, update 
 - `images/home/gallery-02-life-in-croydon.webp` — second home gallery image: community / city.
 - `images/home/gallery-03-roleplay-scenes.webp` — third home gallery image: roleplay scenes.
 - `images/home/gallery-04-civilian-life.webp` — fourth home gallery image: civilian roleplay.
-- `images/home/announcement-banner.jpg` — home-page announcement / partnership banner.
+- `images/home/announcement-banner.webp` — home-page announcement / partnership banner.
 
 ## Department cards
 - `images/departments/met-metropolitan-police.webp` — MET card and department header.
