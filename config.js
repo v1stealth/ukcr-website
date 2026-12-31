@@ -211,7 +211,7 @@ window.SITE = {
   // ==================== 6. ABOUT PAGE ====================
 
   // Top picture
-  aboutImage: "images/about/about-hero.jpg",
+  aboutImage: "images/about/about-hero.jpg.webp",
 
   // About your server
   about: "London Croydon Roleplay is the largest UK-themed roleplay server in all of ER:LC, dedicated to providing a realistic environment for every player. We bring the Croydon Borough to life with hundreds of custom uniforms and liveries, immersive roleplay, constant server events and realistic well-regulated departments like the Metropolitan Police Service and London Fire Brigade backed by daily full sessions.",
