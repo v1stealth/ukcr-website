@@ -12,7 +12,7 @@ window.SITE = {
   short: "UKCR",
 
   // Logo picture
-  logo: "images/brand/ukcr-logo.png",
+  logo: "images/brand/ukcr-logo.webp",
 
   // Discord invite link
   discord: "https://discord.gg/ukcr",
@@ -35,7 +35,7 @@ window.SITE = {
   // ==================== 2. HOME PAGE: top screen ====================
 
   // Big background picture
-  hero: "images/home/home-hero.jpg",
+  hero: "images/home/home-hero.webp",
 
   // Line under the server name
   tagline: "Premier UK Roleplay",
@@ -48,15 +48,15 @@ window.SITE = {
   // Each box has its OWN picture path: [picture, title, description].
   // Change the first value in any row to give that box a different image.
   gallery: [
-    ["images/home/gallery-01-staff-on-duty.jpg","On duty staff","Trained staff and mod calls that get answered."],
-    ["images/home/gallery-02-life-in-croydon.jpg","A day in the city","Events that bring everyone outside."],
+    ["images/home/gallery-01-staff-on-duty.webp","On duty staff","Trained staff and mod calls that get answered."],
+    ["images/home/gallery-02-life-in-croydon.webp","A day in the city","Events that bring everyone outside."],
     [
-      "images/home/gallery-03-roleplay-scenes.jpg",
+      "images/home/gallery-03-roleplay-scenes.webp",
       "Every role has a story",
       "Police, civilians and criminals share one city."
     ],
     [
-      "images/home/gallery-04-civilian-life.jpg",
+      "images/home/gallery-04-civilian-life.webp",
       "Beyond the patrol",
       "Businesses, hangouts and late nights for civilian roleplay."
     ]
@@ -112,7 +112,7 @@ window.SITE = {
       "Metropolitan Police Service",
       "Arrest criminals, keep the streets of Croydon safe.",
       "Open",
-      "images/departments/met-metropolitan-police.jpg"
+      "images/departments/met-metropolitan-police.webp"
     ],
     ["LFB","London Fire Brigade","Respond to fires and save lives.","Open","images/departments/lfb-london-fire-brigade.jpg"],
     [
@@ -120,64 +120,64 @@ window.SITE = {
       "National Highways",
       "Traffic control, roadworks and towing.",
       "Open",
-      "images/departments/nh-national-highways.jpg"
+      "images/departments/nh-national-highways.webp"
     ],
     [
       "CIV",
       "Civilian Businesses",
       "Run a business or work in the city.",
       "Open",
-      "images/departments/civ-civilian-businesses.jpg"
+      "images/departments/civ-civilian-businesses.webp"
     ],
     [
       "MODP",
       "Ministry of Defence Police",
       "A specialist police service protecting the UK’s defence community, sites and assets.",
       "Open",
-      "images/departments/modp-ministry-of-defence-police.jpg"
+      "images/departments/modp-ministry-of-defence-police.webp"
     ],
     [
       "LAS",
       "London Ambulance Service",
       "Provide emergency medical response and patient care across London.",
       "Open",
-      "images/departments/las-london-ambulance-service.jpg"
+      "images/departments/las-london-ambulance-service.webp"
     ],
     [
       "DVSA",
       "Driver & Vehicle Standards Agency",
       "Support road safety through vehicle standards, inspections and driver testing.",
       "Open",
-      "images/departments/dvsa-driver-vehicle-standards-agency.jpg"
+      "images/departments/dvsa-driver-vehicle-standards-agency.webp"
     ],
     [
       "MRT",
       "Mountain Rescue Team",
       "Specialist search and rescue support in challenging environments.",
       "Open",
-      "images/departments/mrt-mountain-rescue-team.jpg"
+      "images/departments/mrt-mountain-rescue-team.webp"
     ],
     [
       "TFL",
       "Transport For London",
       "Support transport services and keep London moving.",
       "Open",
-      "images/departments/tfl-transport-for-london.jpg"
+      "images/departments/tfl-transport-for-london.webp"
     ]
   ],
 
   // Optional custom square icon images for department cards (PNG, JPG or WebP).
   // Upload each image to the matching path. Leave "" to use the built-in symbol.
   departmentIcons: {
-    "MET": "images/departments/icons/met-icon.png",
-    "LFB": "images/departments/icons/lfb-icon.png",
-    "NH": "images/departments/icons/nh-icon.png",
-    "CIV": "images/departments/icons/civ-icon.png",
-    "MODP": "images/departments/icons/modp-icon.png",
-    "LAS": "images/departments/icons/las-icon.png",
-    "DVSA": "images/departments/icons/dvsa-icon.png",
-    "MRT": "images/departments/icons/mrt-icon.png",
-    "TFL": "images/departments/icons/tfl-icon.png"
+    "MET": "images/departments/icons/met-icon.webp",
+    "LFB": "images/departments/icons/lfb-icon.webp",
+    "NH": "images/departments/icons/nh-icon.webp",
+    "CIV": "images/departments/icons/civ-icon.webp",
+    "MODP": "images/departments/icons/modp-icon.webp",
+    "LAS": "images/departments/icons/las-icon.webp",
+    "DVSA": "images/departments/icons/dvsa-icon.webp",
+    "MRT": "images/departments/icons/mrt-icon.webp",
+    "TFL": "images/departments/icons/tfl-icon.webp"
   },
 
   // Set a separate Discord application link for each department.

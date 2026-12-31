@@ -5,39 +5,39 @@ Upload each image to the exact path shown below. The filename is the label for t
 You can upload JPG, PNG or WebP files. If you use a different extension, update the matching path in `config.js`.
 
 ## Brand
-- `images/brand/ukcr-logo.png` — site logo used in the header, footer and partnership heading.
+- `images/brand/ukcr-logo.webp` — site logo used in the header, footer and partnership heading.
 
 ## Home page
-- `images/home/home-hero.jpg` — large home-page background.
-- `images/home/gallery-01-staff-on-duty.jpg` — first home gallery image: staff on duty.
-- `images/home/gallery-02-life-in-croydon.jpg` — second home gallery image: community / city.
-- `images/home/gallery-03-roleplay-scenes.jpg` — third home gallery image: roleplay scenes.
-- `images/home/gallery-04-civilian-life.jpg` — fourth home gallery image: civilian roleplay.
+- `images/home/home-hero.webp` — large home-page background.
+- `images/home/gallery-01-staff-on-duty.webp` — first home gallery image: staff on duty.
+- `images/home/gallery-02-life-in-croydon.webp` — second home gallery image: community / city.
+- `images/home/gallery-03-roleplay-scenes.webp` — third home gallery image: roleplay scenes.
+- `images/home/gallery-04-civilian-life.webp` — fourth home gallery image: civilian roleplay.
 - `images/home/announcement-banner.jpg` — home-page announcement / partnership banner.
 
 ## Department cards
-- `images/departments/met-metropolitan-police.jpg` — MET card and department header.
+- `images/departments/met-metropolitan-police.webp` — MET card and department header.
 - `images/departments/lfb-london-fire-brigade.jpg` — LFB card and department header.
-- `images/departments/nh-national-highways.jpg` — NH card and department header.
-- `images/departments/civ-civilian-businesses.jpg` — CIV card and department header.
-- `images/departments/modp-ministry-of-defence-police.jpg` — MODP card and department header.
-- `images/departments/las-london-ambulance-service.jpg` — LAS card and department header.
-- `images/departments/dvsa-driver-vehicle-standards-agency.jpg` — DVSA card and department header.
-- `images/departments/mrt-mountain-rescue-team.jpg` — MRT card and department header.
-- `images/departments/tfl-transport-for-london.jpg` — TFL card and department header.
+- `images/departments/nh-national-highways.webp` — NH card and department header.
+- `images/departments/civ-civilian-businesses.webp` — CIV card and department header.
+- `images/departments/modp-ministry-of-defence-police.webp` — MODP card and department header.
+- `images/departments/las-london-ambulance-service.webp` — LAS card and department header.
+- `images/departments/dvsa-driver-vehicle-standards-agency.webp` — DVSA card and department header.
+- `images/departments/mrt-mountain-rescue-team.webp` — MRT card and department header.
+- `images/departments/tfl-transport-for-london.webp` — TFL card and department header.
 
 ### Optional custom department icons
 The small symbols above department names can be replaced with your own uploaded image files. The paths are already listed in `config.js` under `departmentIcons`. Upload square PNG, JPG or WebP images to these exact paths:
 
-- `images/departments/icons/met-icon.png` — Metropolitan Police (MET).
-- `images/departments/icons/lfb-icon.png` — London Fire Brigade (LFB).
-- `images/departments/icons/nh-icon.png` — National Highways (NH).
-- `images/departments/icons/civ-icon.png` — Civilian Businesses (CIV).
-- `images/departments/icons/modp-icon.png` — Ministry of Defence Police (MODP).
-- `images/departments/icons/las-icon.png` — London Ambulance Service (LAS).
-- `images/departments/icons/dvsa-icon.png` — Driver & Vehicle Standards Agency (DVSA).
-- `images/departments/icons/mrt-icon.png` — Mountain Rescue Team (MRT).
-- `images/departments/icons/tfl-icon.png` — Transport for London (TFL).
+- `images/departments/icons/met-icon.webp` — Metropolitan Police (MET).
+- `images/departments/icons/lfb-icon.webp` — London Fire Brigade (LFB).
+- `images/departments/icons/nh-icon.webp` — National Highways (NH).
+- `images/departments/icons/civ-icon.webp` — Civilian Businesses (CIV).
+- `images/departments/icons/modp-icon.webp` — Ministry of Defence Police (MODP).
+- `images/departments/icons/las-icon.webp` — London Ambulance Service (LAS).
+- `images/departments/icons/dvsa-icon.webp` — Driver & Vehicle Standards Agency (DVSA).
+- `images/departments/icons/mrt-icon.webp` — Mountain Rescue Team (MRT).
+- `images/departments/icons/tfl-icon.webp` — Transport for London (TFL).
 
 Use a transparent background where appropriate. If an icon file is missing or fails to load, the website automatically shows its built-in symbol instead. To use the built-in symbol intentionally, set that department's value to an empty string in `config.js`.
 
