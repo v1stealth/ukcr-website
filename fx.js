@@ -30,7 +30,15 @@ function animate(){document.querySelectorAll('main section > h1,main section > h
 const baseRoute=route;removeEventListener('hashchange',route);
 function go(){const run=()=>{baseRoute();animate()};document.startViewTransition?document.startViewTransition(run).ready.catch(()=>{}):run()}
 addEventListener('hashchange',go);
-document.addEventListener('click',e=>{const a=e.target.closest('a[href="#about"]');if(!a)return;e.preventDefault();if(location.hash!=='#about')location.hash='#about';else go()});
+// Route internal About and Departments links consistently from the nav and home cards.
+document.addEventListener('click',e=>{
+ const a=e.target.closest('a[href="#about"],a[href="#departments"]');
+ if(!a)return;
+ e.preventDefault();
+ const target=a.getAttribute('href');
+ if(location.hash!==target)location.hash=target;
+ else go();
+});
 $('footer').insertAdjacentHTML('beforeend',`<div class="mark">${S.short}</div>`);
 go();
 
