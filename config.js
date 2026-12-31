@@ -124,16 +124,70 @@ window.SITE = {
       "Run a business or work in the city.",
       "Open",
       "images/civ.jpg"
+    ],
+    [
+      "MODP",
+      "Ministry of Defence Police",
+      "A specialist police service protecting the UK’s defence community, sites and assets.",
+      "Open",
+      "images/police.jpg"
+    ],
+    [
+      "LAS",
+      "London Ambulance Service",
+      "Provide emergency medical response and patient care across London.",
+      "Open",
+      "images/fire.jpg"
+    ],
+    [
+      "DVSA",
+      "Driver & Vehicle Standards Agency",
+      "Support road safety through vehicle standards, inspections and driver testing.",
+      "Open",
+      "images/nh.jpg"
+    ],
+    [
+      "MRT",
+      "Mountain Rescue Team",
+      "Specialist search and rescue support in challenging environments.",
+      "Open",
+      "images/nh.jpg"
+    ],
+    [
+      "TFL",
+      "Transport For London",
+      "Support transport services and keep London moving.",
+      "Open",
+      "images/civ.jpg"
     ]
   ],
 
   // Set a separate Discord application link for each department.
-  // Replace each URL with the correct department application link.
+  // Replace the new department URLs when their application links are ready.
   departmentApplyLinks: {
     "MET": "https://discord.gg/ukcrmet",
     "LFB": "https://discord.gg/jCJPWbY9A6",
     "NH": "https://discord.gg/mV4uj7VvuS",
-    "CIV": "https://discord.gg/vmSvZymqxF"
+    "CIV": "https://discord.gg/vmSvZymqxF",
+    "MODP": "",
+    "LAS": "",
+    "DVSA": "",
+    "MRT": "",
+    "TFL": ""
+  },
+
+  // Optional public Discord/server links, one per department.
+  // Leave blank until the department server link is ready.
+  departmentServerLinks: {
+    "MET": "",
+    "LFB": "",
+    "NH": "",
+    "CIV": "",
+    "MODP": "",
+    "LAS": "",
+    "DVSA": "",
+    "MRT": "",
+    "TFL": ""
   },
 
   // ==================== 6. ABOUT PAGE ====================
@@ -192,8 +246,8 @@ window.SITE = {
           "Exotic Car Permissions",
           "Pistol Permissions",
           "Image & GIF permissions",
-          "Early Previews"
-          "VC Soundboard Access"
+          "Early Previews",
+          "VC Soundboard Access",
           "Exclusive Channels"
         ],
         "more": ["Access to the VIP lounge"], 
