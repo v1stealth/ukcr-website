@@ -96,3 +96,17 @@ section{padding:36px 0}.hero{padding-bottom:32px}h2{font-size:28px}
 .ally h1 img{width:.8em;height:.8em;border-radius:50%;object-fit:cover;vertical-align:-.05em}
 .post{max-width:616px;margin:auto}.post .card{margin:20px 0}.post>.btn{margin:0 8px 0 0}
 .post h3{margin:40px 0 8px;font-size:18px}
+
+/* Subtle scroll reveal: fade and lift both entering and leaving the viewport. */
+.rise{opacity:0;translate:0 16px;transition:opacity .65s ease,translate .65s cubic-bezier(.2,.7,.2,1);will-change:opacity,translate}
+.rise.in{opacity:1;translate:0 0}
+.hover-effect{transition:scale .22s ease,opacity .22s ease,filter .22s ease}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .hover-effect:hover{scale:1.025}
+  .btn.hover-effect:hover{scale:1.035}
+  .pic.hover-effect:hover,.face.hover-effect:hover{scale:1.025}
+}
+@media(prefers-reduced-motion:reduce){
+  .rise{opacity:1;translate:0 0;transition:none;will-change:auto}
+  .hover-effect{transition:none}
+}
