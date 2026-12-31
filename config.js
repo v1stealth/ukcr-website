@@ -114,7 +114,7 @@ window.SITE = {
       "Open",
       "images/departments/met-metropolitan-police.webp"
     ],
-    ["LFB","London Fire Brigade","Respond to fires and save lives.","Open","images/departments/lfb-london-fire-brigade.jpg"],
+    ["LFB","London Fire Brigade","Respond to fires and save lives.","Open","images/departments/lfb-london-fire-brigade.jpg.webp"],
     [
       "NH",
       "National Highways",
