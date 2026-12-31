@@ -210,47 +210,52 @@ window.SITE = {
     ]
   },
 
-  // Paid adverts. Leave "link" empty to send buyers to Discord. Remove all items to hide
+  // Store products: names match the Roblox store listings.
   ads: {
-    "title": "Advertise in paid-ads",
-    "intro": "Buy a post in paid-ads and pick your ping level.",
+    "title": "Promote your community",
+    "intro": "Choose the advertising service you want to purchase.",
     "items": [
       {
-        "name": "No-ping ad",
-        "text": "Posted to paid-ads with no ping.",
+        "name": "Instant Post",
+        "text": "Get a standard promotional post published in the paid-ads channel.",
         "color": "#d63cf0",
         "link": ""
       },
       {
-        "name": "@here ad",
-        "text": "Posted to paid-ads with an @here ping.",
+        "name": "Priority Queue",
+        "text": "Give your promotional post priority in the posting queue.",
         "color": "#7ef23a",
         "link": ""
       },
       {
-        "name": "@everyone ad",
-        "text": "Posted to paid-ads with an @everyone ping.",
+        "name": "Custom Channel",
+        "text": "Get a dedicated custom channel for your community promotion.",
         "color": "#38c8f0",
+        "link": ""
+      },
+      {
+        "name": "Here Ping",
+        "text": "Promote your post with an @here notification.",
+        "color": "#f0b84b",
+        "link": ""
+      },
+      {
+        "name": "Everyone Ping",
+        "text": "Promote your post with an @everyone notification.",
+        "color": "#0a84ff",
         "link": ""
       }
     ]
   },
 
-  // Sponsored giveaways (works like adverts)
+  // Sponsored giveaway product.
   giveaways: {
-    "title": "Sponsored giveaways",
-    "intro": "Sponsor a giveaway to promote your community.",
+    "title": "Sponsored Giveaway",
+    "intro": "Sponsor a community giveaway to promote your community.",
     "items": [
       {
-        "name": "No-ping giveaway",
-        "text": "Posted with no ping. You supply the prize and rules.",
-        "color": "#0a84ff",
-        "link": ""
-      },
-      {"name":"@here giveaway","text":"Posted with an @here ping.","color":"#0a84ff","link":""},
-      {
-        "name": "@everyone giveaway",
-        "text": "Posted with an @everyone ping.",
+        "name": "Sponsored Giveaway",
+        "text": "Sponsor a giveaway. You supply the prize and rules.",
         "color": "#0a84ff",
         "link": ""
       }
