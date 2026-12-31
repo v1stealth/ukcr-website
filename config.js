@@ -66,7 +66,7 @@ window.SITE = {
 
   // Announcement picture, title and text
   banner: {
-    "image": "images/partners/melonly-feature-image.jp.webp",
+    "image": "images/home/announcement-banner.webp",
     "title": "Our latest partnership and membership",
     "text": "Announce your news here."
   },
