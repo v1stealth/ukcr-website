@@ -84,6 +84,13 @@ section{padding:36px 0}.hero{padding-bottom:32px}h2{font-size:28px}
 .claim li::before{content:counter(s);grid-row:span 2;width:22px;height:22px;border-radius:6px;background:#fff;color:#000;text-align:center;font-size:12px;font-weight:600}
 @media(max-width:700px){.grid>.shot,.grid>.shot:nth-child(n){grid-column:1/-1;height:250px}}
 
+/* Perks: retain the dark cards while giving purchase buttons and icons clear accent colours. */
+.buy .ico{box-shadow:0 0 16px color-mix(in srgb,var(--c) 16%,transparent)}
+.buy .btn{color:#080808;font-weight:700;letter-spacing:.01em;box-shadow:0 4px 16px color-mix(in srgb,var(--c) 18%,transparent)}
+.buy .btn:hover{filter:brightness(1.08)}
+.apply-dept{background:#38c8f0;border-color:#38c8f0;color:#061016}
+.apply-dept:hover{background:#7ef23a;border-color:#7ef23a;color:#071000}
+
 /* partnership page */
 .hero.ally h1{max-width:760px;font-size:clamp(30px,4.5vw,58px);line-height:1.08}
 .ally h1 img{width:.8em;height:.8em;border-radius:50%;object-fit:cover;vertical-align:-.05em}
