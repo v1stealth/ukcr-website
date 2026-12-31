@@ -1,7 +1,7 @@
 This is a plain static website. There is no build step.
 
 IMAGE UPLOADS
-See images/README.md for the complete labelled image list. The exact image paths are already configured in config.js. Upload each image into the matching folder with the exact filename. Images are not bundled automatically: you must upload the actual files.
+See images/README.md for the complete labelled image list, including optional custom department icons. The exact image paths are already configured in config.js. Upload each image into the matching folder with the exact filename. Images are not bundled automatically: you must upload the actual files.
 
 SITE CONTENT
 Edit config.js to change site text, links, departments, perks, seasonal effects and image paths. editor.html can help edit the config, but it embeds uploaded images as data URLs if you use its image picker.
