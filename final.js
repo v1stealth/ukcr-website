@@ -43,3 +43,9 @@ $('main').addEventListener('click',e=>{const k=e.target.dataset.go;if(k)document
 // snow only on Home and Perks, as in the recording
 const snowOn=()=>c.style.display=['','#home','#store'].includes(location.hash)?'':'none';
 addEventListener('hashchange',snowOn);snowOn();
+
+// header: Discord button on the right, highlight the current page, solid once scrolled
+$('header').insertAdjacentHTML('beforeend',`<a class="btn w top-join" href="${S.discord}">Join Discord</a>`);
+const mark=()=>document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('here',a.getAttribute('href')===(location.hash||'#home')));
+const solid=()=>$('header').classList.toggle('solid',scrollY>20);
+addEventListener('hashchange',mark);addEventListener('scroll',solid,{passive:true});mark();solid();
