@@ -25,8 +25,8 @@ paint=()=>{for(const [id,v] of [['members',live.members],['players',live.players
 reveal=()=>{const r=$('.reveal');if(!r)return;const b=r.getBoundingClientRect(),w=r.children,p=(innerHeight*.85-b.top)/(b.height+innerHeight*.25);[...w].forEach((s,i)=>s.classList.toggle('on',i<p*w.length))};
 addEventListener('scroll',reveal,{passive:true});
 
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
-function animate(){document.querySelectorAll('.card,.shot,.row,.dept,h2').forEach((e,i)=>{e.classList.add('rise');e.style.transitionDelay=(i%3)*70+'ms';io.observe(e)});paint();reveal()}
+const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('in',e.isIntersecting)),{threshold:.12,rootMargin:'0px 0px -4% 0px'});
+function animate(){document.querySelectorAll('main section > h1,main section > h2,main section > p,main section > .grid,main section > .card,main section > .reveal,main section > .btn,main section > .shot,main section > .dept,main section > .facts,footer > *').forEach((e,i)=>{e.classList.add('rise');e.style.transitionDelay=(i%3)*45+'ms';io.observe(e)});document.querySelectorAll('.btn,.card,.shot,.pic,.face,button,nav a,footer .icons a').forEach(e=>e.classList.add('hover-effect'));paint();reveal()}
 const baseRoute=route;removeEventListener('hashchange',route);
 function go(){const run=()=>{baseRoute();animate()};document.startViewTransition?document.startViewTransition(run).ready.catch(()=>{}):run()}
 addEventListener('hashchange',go);
