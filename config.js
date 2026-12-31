@@ -27,7 +27,7 @@ window.SITE = {
   uptime: "7 Days A Week",
 
   // Discord member count
-  members: "Amount",
+  members: "13500",
 
   // ==================== 2. HOME PAGE: top screen ====================
 
@@ -86,15 +86,15 @@ window.SITE = {
   // Social links ("#" = not set yet)
   socials: {
     "Discord": "https://discord.gg/ukcr",
-    "Roblox": "#",
+    "Roblox": "https://www.roblox.com/communities/32429714/UKCR-UK-London-Croydon-Roleplay#!/about",
     "TikTok": "https://www.tiktok.com/@ukcr.rp",
   },
 
   // Name shown under each social
-  handles: {"Discord":"discord.gg/ukcr","Roblox":"Your group","TikTok":"@ukcr.rp"},
+  handles: {"Discord":"discord.gg/ukcr","Roblox":"https://www.roblox.com/communities/32429714/UKCR-UK-London-Croydon-Roleplay#!/about","TikTok":"@ukcr.rp"},
 
   // Closing text at the bottom
-  story: "Join the Discord to get your roles, meet the community and jump into a scene tonight.",
+  story: "Join the Discord to get your roles, meet the community and jump into a scene at anytime.",
 
   // ==================== 5. DEPARTMENTS ====================
 
@@ -130,10 +130,10 @@ window.SITE = {
   // Set a separate Discord application link for each department.
   // Replace each URL with the correct department application link.
   departmentApplyLinks: {
-    "MET": "https://discord.gg/ukcr",
-    "LFB": "https://discord.gg/ukcr",
-    "NH": "https://discord.gg/ukcr",
-    "CIV": "https://discord.gg/ukcr"
+    "MET": "https://discord.gg/ukcrmet",
+    "LFB": "https://discord.gg/jCJPWbY9A6",
+    "NH": "https://discord.gg/mV4uj7VvuS",
+    "CIV": "https://discord.gg/vmSvZymqxF"
   },
 
   // ==================== 6. ABOUT PAGE ====================
@@ -144,7 +144,7 @@ window.SITE = {
   // About your server
   about: "London Croydon Roleplay is the largest UK-themed roleplay server in all of ER:LC, dedicated to providing a realistic environment for every player. We bring the Croydon Borough to life with hundreds of custom uniforms and liveries, innersive roleplay, constant server events and realistic well-regulated departments like the Metropolitan Police Service and London Fire Brigade backed by daily full sessions.",
 
-  // Each: [title, description]
+  // Each: [title, description] Need Alexis's features from DMs
   features: [
     ["Automated voice dispatch","Describe your dispatch system here."],
     ["Automated support","Describe your support tools here."]
@@ -155,15 +155,15 @@ window.SITE = {
 
   // Each: [question, answer]
   faq: [
-    ["How do I join?","Join the Discord and follow the welcome channel."],
-    ["When is the server open?","Put your hours here."]
+    ["How do I join?","Join discord.gg/ukcr."],
+    ["When do sessions normally start?","Weekdays at 14:30PM and Weekdays at 09:30AM."]
   ],
 
   // Text above the team
   teamIntro: "A small team that keeps the community thriving.",
 
   // One block per staff member
-  team: [{"photo":"images/staff1.jpg","name":"Your name","role":"Management","bio":"Short bio."}],
+  team: [{"photo":"images/staff1.jpg","name":"Ace","role":"Chairman","bio":"Short bio."}],
 
   // "Help run the city" box
   help: {
@@ -189,23 +189,25 @@ window.SITE = {
         "color": "#d946ef",
         "text": "Your boost helps keep the community running.",
         "list": [
-          "Priority release for applications and events",
-          "Access to the VIP lounge",
-          "Image and stream permissions",
-          "Posting in media channels"
+          "Exotic Car Permissions",
+          "Pistol Permissions",
+          "Image & GIF permissions",
+          "Early Previews"
+          "VC Soundboard Access"
+          "Exclusive Channels"
         ],
-        "more": ["Add another perk here"],
-        "extra": [["Boosted once","What one boost unlocks."],["Boosted twice","What two boosts unlock."]]
+        "more": ["Access to the VIP lounge"], 
+        "extra": [["Boosted once","Empty."],["Boosted twice","Empty."]]
       },
       {
         "icon": "",
         "name": "Active Roleplayer",
-        "badge": "In-game hours",
+        "badge": "250 In-game hours",
         "color": "#34d399",
         "text": "Earned by playing on our server.",
-        "list": ["Request game events","Exclusive chats"],
+        "list": ["Perk 1","Perk 2"],
         "more": ["Add another perk here"],
-        "extra": [["How to check","Explain how members see their hours."]]
+        "extra": [["How to check"," Check yours with /playtime-me."]]
       }
     ]
   },
@@ -217,33 +219,33 @@ window.SITE = {
     "items": [
       {
         "name": "Instant Post",
-        "text": "Get a standard promotional post published in the paid-ads channel.",
+        "text": "Get a standard promotional post published in the advertisements channel.",
         "color": "#d63cf0",
-        "link": ""
+        "link": "https://www.roblox.com/catalog/140610117935498/UKCR-Instant-Post"
       },
       {
         "name": "Priority Queue",
         "text": "Give your promotional post priority in the posting queue.",
         "color": "#7ef23a",
-        "link": ""
+        "link": "https://www.roblox.com/catalog/89190580270734/UKCR-Priority-Queue"
       },
       {
         "name": "Custom Channel",
         "text": "Get a dedicated custom channel for your community promotion.",
         "color": "#38c8f0",
-        "link": ""
+        "link": "https://www.roblox.com/catalog/73883062843564/UKCR-Custom-Channel"
       },
       {
         "name": "Here Ping",
         "text": "Promote your post with an @here notification.",
         "color": "#f0b84b",
-        "link": ""
+        "link": "https://www.roblox.com/catalog/75843629310069/UKCR-Here-Ping"
       },
       {
         "name": "Everyone Ping",
         "text": "Promote your post with an @everyone notification.",
         "color": "#0a84ff",
-        "link": ""
+        "link": "https://www.roblox.com/catalog/97380532917707/UKCR-Everyone-Ping"
       }
     ]
   },
@@ -257,7 +259,7 @@ window.SITE = {
         "name": "Sponsored Giveaway",
         "text": "Sponsor a giveaway. You supply the prize and rules.",
         "color": "#0a84ff",
-        "link": ""
+        "link": "https://www.roblox.com/catalog/125815439198337/UKCR-Sponsored-Giveaway"
       }
     ]
   },
@@ -267,9 +269,9 @@ window.SITE = {
     "title": "How claiming works",
     "intro": "Every purchase is handled through a Discord ticket.",
     "steps": [
-      ["Open a ticket","After buying the gamepass, open a ticket in our Discord."],
+      ["Open a ticket","After buying the gamepass, open an ownership ticket in our Discord."],
       ["Share proof of purchase","Send a screenshot of the gamepass in your inventory."],
-      ["Receive your purchase","Staff will set it up for you."]
+      ["Receive your purchase","The team then will set it up for you."]
     ]
   },
 
@@ -284,11 +286,11 @@ window.SITE = {
     about: "Melonly is a management service for ER:LC communities, with a live moderator panel, shift and activity tracking, applications and a Discord bot.",
     buttons: [
       ["Visit Melonly", "https://melonly.xyz"],
-      ["More information", "https://docs.melonly.xyz"]
+      ["More information", "https://discord.com/channels/1299037598500655145/1551173121502089246"]
     ],
     extraTitle: "Using Melonly with us",
     extraText: "Muted or banned? You can appeal a Discord action through our Melonly form.",
-    signName: "Your name",
+    signName: "Ace",
     signRole: "Community Owner"
   },
 
