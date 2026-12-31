@@ -67,7 +67,7 @@ window.SITE = {
   banner: {
     "image": "images/home/announcement-banner.jpg",
     "title": "Our latest partnership and membership",
-    "text": "Updates, announcements and news from the UKCR community."
+    "text": "Announce your news here."
   },
 
   // Each: [button text, link]
@@ -201,8 +201,11 @@ window.SITE = {
   // About your server
   about: "London Croydon Roleplay is the largest UK-themed roleplay server in all of ER:LC, dedicated to providing a realistic environment for every player. We bring the Croydon Borough to life with hundreds of custom uniforms and liveries, immersive roleplay, constant server events and realistic well-regulated departments like the Metropolitan Police Service and London Fire Brigade backed by daily full sessions.",
 
-  // Add verified features when their descriptions are ready. Empty list hides this section.
-  features: [],
+  // Each: [title, description]
+  features: [
+    ["Automated voice dispatch","Describe your dispatch system here."],
+    ["Automated support","Describe your support tools here."]
+  ],
 
   // Text above the team
   teamIntro: "A small team that keeps the community thriving.",
@@ -281,7 +284,17 @@ window.SITE = {
         "text": "Promote your post with an @everyone notification.",
         "color": "#0a84ff",
         "link": "https://www.roblox.com/catalog/97380532917707/UKCR-Everyone-Ping"
-      }
+      }      },
+      {
+        "icon": "",
+        "name": "Active Roleplayer",
+        "badge": "250 In-game hours",
+        "color": "#34d399",
+        "text": "Earned by playing on our server.",
+        "list": ["Perk 1","Perk 2"],
+        "more": ["Add another perk here"],
+        "extra": [["How to check"," Check yours with /playtime-me."]]
+
     ]
   },
 
