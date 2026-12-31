@@ -12,7 +12,7 @@ window.SITE = {
   short: "UKCR",
 
   // Logo picture
-  logo: "images/logo.png",
+  logo: "images/brand/ukcr-logo.png",
 
   // Discord invite link
   discord: "https://discord.gg/ukcr",
@@ -35,7 +35,7 @@ window.SITE = {
   // ==================== 2. HOME PAGE: top screen ====================
 
   // Big background picture
-  hero: "images/hero.jpg",
+  hero: "images/home/home-hero.jpg",
 
   // Line under the server name
   tagline: "Premier UK Roleplay",
@@ -47,15 +47,15 @@ window.SITE = {
 
   // 4 boxes, each: [picture, title, description]
   gallery: [
-    ["images/1.jpg","On duty staff","Trained staff and mod calls that get answered."],
-    ["images/2.jpg","A day in the city","Events that bring everyone outside."],
+    ["images/home/gallery-01-staff-on-duty.jpg","On duty staff","Trained staff and mod calls that get answered."],
+    ["images/home/gallery-02-life-in-croydon.jpg","A day in the city","Events that bring everyone outside."],
     [
-      "images/3.jpg",
+      "images/home/gallery-03-roleplay-scenes.jpg",
       "Every role has a story",
       "Police, civilians and criminals share one city."
     ],
     [
-      "images/4.jpg",
+      "images/home/gallery-04-civilian-life.jpg",
       "Beyond the patrol",
       "Businesses, hangouts and late nights for civilian roleplay."
     ]
@@ -65,7 +65,7 @@ window.SITE = {
 
   // Announcement picture, title and text
   banner: {
-    "image": "images/banner.jpg",
+    "image": "images/home/announcement-banner.jpg",
     "title": "Our latest partnership and membership",
     "text": "Announce your news here."
   },
@@ -111,57 +111,57 @@ window.SITE = {
       "Metropolitan Police Service",
       "Arrest criminals, keep the streets of Croydon safe.",
       "Open",
-      "images/police.jpg"
+      "images/departments/met-metropolitan-police.jpg"
     ],
-    ["LFB","London Fire Brigade","Respond to fires and save lives.","Open","images/fire.jpg"],
+    ["LFB","London Fire Brigade","Respond to fires and save lives.","Open","images/departments/lfb-london-fire-brigade.jpg"],
     [
       "NH",
       "National Highways",
       "Traffic control, roadworks and towing.",
       "Open",
-      "images/nh.jpg"
+      "images/departments/nh-national-highways.jpg"
     ],
     [
       "CIV",
       "Civilian Businesses",
       "Run a business or work in the city.",
       "Open",
-      "images/civ.jpg"
+      "images/departments/civ-civilian-businesses.jpg"
     ],
     [
       "MODP",
       "Ministry of Defence Police",
       "A specialist police service protecting the UK’s defence community, sites and assets.",
       "Open",
-      "images/police.jpg"
+      "images/departments/modp-ministry-of-defence-police.jpg"
     ],
     [
       "LAS",
       "London Ambulance Service",
       "Provide emergency medical response and patient care across London.",
       "Open",
-      "images/fire.jpg"
+      "images/departments/las-london-ambulance-service.jpg"
     ],
     [
       "DVSA",
       "Driver & Vehicle Standards Agency",
       "Support road safety through vehicle standards, inspections and driver testing.",
       "Open",
-      "images/nh.jpg"
+      "images/departments/dvsa-driver-vehicle-standards-agency.jpg"
     ],
     [
       "MRT",
       "Mountain Rescue Team",
       "Specialist search and rescue support in challenging environments.",
       "Open",
-      "images/nh.jpg"
+      "images/departments/mrt-mountain-rescue-team.jpg"
     ],
     [
       "TFL",
       "Transport For London",
       "Support transport services and keep London moving.",
       "Open",
-      "images/civ.jpg"
+      "images/departments/tfl-transport-for-london.jpg"
     ]
   ],
 
@@ -196,16 +196,13 @@ window.SITE = {
   // ==================== 6. ABOUT PAGE ====================
 
   // Top picture
-  aboutImage: "images/about.jpg",
+  aboutImage: "images/about/about-hero.jpg",
 
   // About your server
   about: "London Croydon Roleplay is the largest UK-themed roleplay server in all of ER:LC, dedicated to providing a realistic environment for every player. We bring the Croydon Borough to life with hundreds of custom uniforms and liveries, innersive roleplay, constant server events and realistic well-regulated departments like the Metropolitan Police Service and London Fire Brigade backed by daily full sessions.",
 
   // Each: [title, description] Need Alexis's features from DMs
-  features: [
-    ["Automated voice dispatch","Describe your dispatch system here."],
-    ["Automated support","Describe your support tools here."]
-  ],
+  features: [], // Add feature cards here when their details are ready; empty list hides the section.
 
   // Text above the questions
   questionsIntro: "The things new members ask most. Anything else, ask in our Discord.",
@@ -220,7 +217,7 @@ window.SITE = {
   teamIntro: "A small team that keeps the community thriving.",
 
   // One block per staff member
-  team: [{"photo":"images/staff1.jpg","name":"Ace","role":"Chairman","bio":"Short bio."}],
+  team: [], // Add staff profiles here; empty list hides the team cards.
 
   // "Help run the city" box
   help: {
@@ -336,8 +333,8 @@ window.SITE = {
 
   partner: {
     name: "Melonly",
-    image: "images/partner.jpg",
-    logo: "images/melonly.png",
+    image: "images/partners/melonly-feature-image.jpg",
+    logo: "images/partners/melonly-logo.png",
     subtitle: "Proud partners of London Croydon Roleplay.",
     intro: "We're excited to announce our partnership with Melonly. Working together helps us run a smoother, fairer server for everyone.",
     about: "Melonly is a management service for ER:LC communities, with a live moderator panel, shift and activity tracking, applications and a Discord bot.",
@@ -372,7 +369,7 @@ window.SITE = {
   // ==================== 10. LEGAL PAGES ====================
 
   // Top picture
-  legalImage: "images/legal.jpg",
+  legalImage: "images/legal/legal-page-hero.jpg",
 
   // Date last updated
   updated: "31 December 2026",
