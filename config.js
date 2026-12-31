@@ -199,7 +199,7 @@ window.SITE = {
   aboutImage: "images/about/about-hero.jpg",
 
   // About your server
-  about: "London Croydon Roleplay is the largest UK-themed roleplay server in all of ER:LC, dedicated to providing a realistic environment for every player. We bring the Croydon Borough to life with hundreds of custom uniforms and liveries, innersive roleplay, constant server events and realistic well-regulated departments like the Metropolitan Police Service and London Fire Brigade backed by daily full sessions.",
+  about: "London Croydon Roleplay is the largest UK-themed roleplay server in all of ER:LC, dedicated to providing a realistic environment for every player. We bring the Croydon Borough to life with hundreds of custom uniforms and liveries, immersive roleplay, constant server events and realistic well-regulated departments like the Metropolitan Police Service and London Fire Brigade backed by daily full sessions.",
 
   // Add verified features when their descriptions are ready. Empty list hides this section.
   features: [],
@@ -357,25 +357,13 @@ window.SITE = {
 
   // Terms of Service. \n starts a new numbered line
   terms: {
-    "summary": "Plain-language summary of your terms.",
-    "sections": [
-      ["Acceptance","By using this site and our server you agree to these terms."],
-      ["Conduct","Follow our rules, Discord’s and Roblox’s."],
-      ["Purchases","Purchases are fulfilled according to the product description and the instructions provided at checkout. Contact the team through the official Discord if you need help with an order."],
-      ["Contact","Open a ticket in our Discord."]
-    ]
+    "summary": "The current Terms of Service are published at the official UKCR policy link below.",
+    "sections": []
   },
 
   // Privacy Policy
   privacy: {
-    "summary": "This site has no accounts or forms.",
-    "sections": [
-      [
-        "What is collected",
-        "Our host may keep standard server logs, and fonts load from Google."
-      ],
-      ["Other services","Discord, Roblox and payment pages have their own policies."],
-      ["Contact","Open a ticket in our Discord."]
-    ]
+    "summary": "The current Privacy Policy is published at the official UKCR policy link below.",
+    "sections": []
   },
 };
