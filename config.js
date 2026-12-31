@@ -67,7 +67,7 @@ window.SITE = {
   banner: {
     "image": "images/home/announcement-banner.jpg",
     "title": "Our latest partnership and membership",
-    "text": "Announce your news here."
+    "text": "Updates, announcements and news from the UKCR community."
   },
 
   // Each: [button text, link]
@@ -201,17 +201,8 @@ window.SITE = {
   // About your server
   about: "London Croydon Roleplay is the largest UK-themed roleplay server in all of ER:LC, dedicated to providing a realistic environment for every player. We bring the Croydon Borough to life with hundreds of custom uniforms and liveries, innersive roleplay, constant server events and realistic well-regulated departments like the Metropolitan Police Service and London Fire Brigade backed by daily full sessions.",
 
-  // Each: [title, description] Need Alexis's features from DMs
-  features: [], // Add feature cards here when their details are ready; empty list hides the section.
-
-  // Text above the questions
-  questionsIntro: "The things new members ask most. Anything else, ask in our Discord.",
-
-  // Each: [question, answer]
-  faq: [
-    ["How do I join?","Join discord.gg/ukcr."],
-    ["When do sessions normally start?","Weekdays at 14:30PM and Weekdays at 09:30AM."]
-  ],
+  // Add verified features when their descriptions are ready. Empty list hides this section.
+  features: [],
 
   // Text above the team
   teamIntro: "A small team that keeps the community thriving.",
@@ -253,16 +244,6 @@ window.SITE = {
         "more": ["Access to the VIP lounge"], 
         "extra": []
       },
-      {
-        "icon": "",
-        "name": "Active Roleplayer",
-        "badge": "250 In-game hours",
-        "color": "#34d399",
-        "text": "Earned by playing on our server.",
-        "list": ["Perk 1","Perk 2"],
-        "more": ["Add another perk here"],
-        "extra": [["How to check"," Check yours with /playtime-me."]]
-      }
     ]
   },
 
@@ -380,7 +361,7 @@ window.SITE = {
     "sections": [
       ["Acceptance","By using this site and our server you agree to these terms."],
       ["Conduct","Follow our rules, Discord’s and Roblox’s."],
-      ["Purchases","Add your refund rules here."],
+      ["Purchases","Purchases are fulfilled according to the product description and the instructions provided at checkout. Contact the team through the official Discord if you need help with an order."],
       ["Contact","Open a ticket in our Discord."]
     ]
   },
