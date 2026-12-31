@@ -11,7 +11,7 @@ pages.home=()=>`<section class="hero" ${bg(S.hero)}><h1>${S.name}</h1><p>${S.tag
 <section><div class="shot banner" ${bg(S.banner.image)}><h2>${S.banner.title}</h2><p>${S.banner.text}</p><div>${map(S.bannerButtons,([t,u],i)=>`<a class="btn ${i?'':'w'}" href="${u}">${t}</a>`)}</div></div></section>
 <section><h2>Three ways in</h2><p>${S.waysIntro}</p><br><div class="grid">${map(S.ways,([n,d,u],i)=>`<a class="card" href="${u}">${svg([I.case,I.list,I.help][i%3])}<h3>${n}</h3><p>${d}</p><br><b>Open →</b></a>`)}</div></section>
 <section><h2>One community, a few places to find us</h2><div class="grid">${map(Object.entries(S.socials),([n,u])=>`<a class="card soc" href="${u}"><span class="ico"><img src="https://cdn.simpleicons.org/${n.toLowerCase()}/ffffff" alt=""></span><div><b>${n}</b><small>${S.handles[n]||''}</small></div><i>↗</i></a>`)}</div></section>
-${head('Your story starts in '+S.short,S.story,`${join}<a class="btn" href="${S.links['Share feedback']}">Share feedback</a>`)}`;
+${head('Your story starts in '+S.short,S.story,`${join}`)}`;
 
 pages.about=()=>`<section class="hero mid" ${bg(S.aboutImage)}><h1>About Us</h1><p>${S.tagline}</p></section>
 <section><h2>Our server</h2><p>${S.about}</p><br><div class="card facts">${map([['Established',S.since],['Game','ER:LC'],['Join code',S.joinCode],['Server online',S.uptime]],([a,b])=>`<div><small>${a}</small><h3>${b}</h3></div>`)}</div></section>
@@ -21,7 +21,7 @@ pages.about=()=>`<section class="hero mid" ${bg(S.aboutImage)}><h1>About Us</h1>
 <section><h2>Management</h2><p>${S.teamIntro}</p><br>${team()}</section>
 <section><div class="card"><h2>${S.help.title}</h2><p>${S.help.text}</p><a class="btn w" href="${S.help.url}">${S.help.button}</a></div></section>`;
 
-pages.departments=()=>`<section class="center"><h1>The ${S.short} department directory</h1><p>Pick the one that matches who you want to be in the city.</p></section>${map(S.departments,([k,n,d,s,i])=>`<section class="dept"><div class="pic big" ${bg(i)}><span>● ${k}</span><span>${s}</span></div><h2>${n}</h2><p>${d}</p>${map(S.deptLinks[k]||[],([t,u])=>`<a class="row one out" href="${u}">${t}<i>↗</i></a>`)}<a class="btn w" href="${S.discord}">Apply to ${k}</a><a class="btn" href="${S.discord}">Join the Discord</a></section>`)}${find()}`;
+pages.departments=()=>`<section class="center"><h1>The ${S.short} department directory</h1><p>Pick the one that matches who you want to be in the city.</p></section>${map(S.departments,([k,n,d,s,i])=>`<section class="dept"><div class="pic big" ${bg(i)}><span>● ${k}</span><span>${s}</span></div><h2>${n}</h2><p>${d}</p><a class="btn w apply-dept" href="${(S.departmentApplyLinks||{})[k]||S.discord}">Apply to ${n}</a></section>`)}${find()}`;
 go();
 
 const legalPage=(title,key,other,label)=>()=>{const d=S[key];return `<section class="hero mid" ${bg(S.legalImage)}><h1>${title}</h1><p>The ${title.toLowerCase()} for ${S.name}.</p></section>
