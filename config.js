@@ -29,6 +29,9 @@ window.SITE = {
   // Discord member count
   members: "13500",
 
+  // Seasonal visual effect. Toggle enabled and choose winter, spring, summer, autumn, or none.
+  seasonalEffect: { enabled: true, theme: "winter", density: 35 },
+
   // ==================== 2. HOME PAGE: top screen ====================
 
   // Big background picture
@@ -251,7 +254,7 @@ window.SITE = {
           "Exclusive Channels"
         ],
         "more": ["Access to the VIP lounge"], 
-        "extra": [["Boosted once","Empty."],["Boosted twice","Empty."]]
+        "extra": []
       },
       {
         "icon": "",
@@ -362,6 +365,9 @@ window.SITE = {
     "Appeal a Discord action": "https://melonly.com/forms/7544402171924582400",
     "Partnership": "#partnership"
   },
+
+  // Official policy pages: these links are the source of truth.
+  legalUrls: { privacy: "https://api.ukcroydon.co.uk/privacy", terms: "https://api.ukcroydon.co.uk/terms" },
 
   // ==================== 10. LEGAL PAGES ====================
 
