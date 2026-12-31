@@ -106,3 +106,11 @@ section{padding:36px 0}.hero{padding-bottom:32px}h2{font-size:28px}
 .dept-icon{overflow:hidden;padding:5px}.dept-icon img{display:block;width:100%;height:100%;object-fit:contain;border-radius:6px}
 
 .dept-icon .dept-icon-fallback{display:none}.dept-icon.failed img{display:none}.dept-icon.failed .dept-icon-fallback{display:grid}
+
+/* Keep department icons aligned with the status label and heading. */
+.dc .top{display:flex;align-items:center;gap:10px;min-height:40px}
+.dc .dept-icon{display:inline-grid;flex:0 0 40px;width:40px;height:40px;margin:0 0 0 0;padding:5px;vertical-align:middle}
+.dc .dept-icon img{width:100%;height:100%;object-fit:contain}
+.dc .dept-icon-fallback{width:100%;height:100%;place-items:center}
+.dc .dept-icon-fallback .ico{width:100%;height:100%;margin:0;border:0;background:transparent}
+.dc .top small{margin-left:auto;line-height:1.2;text-align:right}
