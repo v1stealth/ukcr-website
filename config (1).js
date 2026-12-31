@@ -1,0 +1,349 @@
+// EDIT YOUR WEBSITE HERE. Change only the text inside "quotes".
+// Keep the quotes, commas and brackets. Pictures go in the "images" folder.
+
+window.SITE = {
+
+  // ==================== 1. BASICS ====================
+
+  // Full server name
+  name: "London Croydon Roleplay",
+
+  // Short name (top left and footer)
+  short: "UKCR",
+
+  // Logo picture
+  logo: "images/logo.png",
+
+  // Discord invite link
+  discord: "https://discord.gg/ukcr",
+
+  // ER:LC join code
+  joinCode: "ukcrA/B",
+
+  // Year started
+  since: "2025",
+
+  // Uptime stat
+  uptime: "7 Days A Week",
+
+  // Discord member count
+  members: "Amount",
+
+  // ==================== 2. HOME PAGE: top screen ====================
+
+  // Big background picture
+  hero: "images/hero.jpg",
+
+  // Line under the server name
+  tagline: "Premier UK Roleplay",
+
+  // Large text that lights up on scroll
+  intro: "The largest European ER:LC Server. Fair staff, clear rules and scenes you can be apart of",
+
+  // ==================== 3. HOME PAGE: photo gallery ====================
+
+  // 4 boxes, each: [picture, title, description]
+  gallery: [
+    ["images/1.jpg","On duty staff","Trained staff and mod calls that get answered."],
+    ["images/2.jpg","A day in the city","Events that bring everyone outside."],
+    [
+      "images/3.jpg",
+      "Every role has a story",
+      "Police, civilians and criminals share one city."
+    ],
+    [
+      "images/4.jpg",
+      "Beyond the patrol",
+      "Businesses, hangouts and late nights for civilian roleplay."
+    ]
+  ],
+
+  // ==================== 4. HOME PAGE: banner and links ====================
+
+  // Announcement picture, title and text
+  banner: {
+    "image": "images/banner.jpg",
+    "title": "Our latest partnership and membership",
+    "text": "Announce your news here."
+  },
+
+  // Each: [button text, link]
+  bannerButtons: [["See the partnership","#partnership"],["Explore our perks","#store"]],
+
+  // Text under "Three ways in"
+  waysIntro: "Join the team, check the logs or appeal an action.",
+
+  // Each: [title, description, link]
+  ways: [
+    ["Apply for staff","Join the team that runs the server.","https://discord.gg/ukcr"],
+    [
+      "Appeal a Discord action",
+      "Muted or banned?",
+      "https://melonly.com/forms/7544402171924582400"
+    ]
+  ],
+
+  // Social links ("#" = not set yet)
+  socials: {
+    "Discord": "https://discord.gg/ukcr",
+    "Roblox": "#",
+    "TikTok": "https://www.tiktok.com/@ukcr.rp",
+    "YouTube": "#"
+  },
+
+  // Name shown under each social
+  handles: {"Discord":"discord.gg/ukcr","Roblox":"Your group","TikTok":"@ukcr.rp","YouTube":"@"},
+
+  // Closing text at the bottom
+  story: "Join the Discord to get your roles, meet the community and jump into a scene tonight.",
+
+  // ==================== 5. DEPARTMENTS ====================
+
+  // Intro line
+  deptIntro: "Each managed and monitored by server management.",
+
+  // Each: [short code, name, description, status, picture]
+  departments: [
+    [
+      "MET",
+      "Metropolitan Police Service",
+      "Arrest criminals, keep the streets of Croydon safe.",
+      "Open",
+      "images/police.jpg"
+    ],
+    ["LFB","London Fire Brigade","Respond to fires and save lives.","Open","images/fire.jpg"],
+    [
+      "NH",
+      "National Highways",
+      "Traffic control, roadworks and towing.",
+      "Open",
+      "images/nh.jpg"
+    ],
+    [
+      "CIV",
+      "Civilian Businesses",
+      "Run a business or work in the city.",
+      "Open",
+      "images/civ.jpg"
+    ]
+  ],
+
+  // Links per department. Short codes must match the ones above
+  deptLinks: {
+    "MET": [
+      ["Department Guidebook","https://discord.gg/ukcr"],
+      ["Department Discord","https://discord.gg/ukcr"]
+    ],
+    "LFB": [
+      ["Department Guidebook","https://discord.gg/ukcr"],
+      ["Department Discord","https://discord.gg/ukcr"]
+    ],
+    "NH": [
+      ["Department Guidebook","https://discord.gg/ukcr"],
+      ["Department Discord","https://discord.gg/ukcr"]
+    ],
+    "CIV": [
+      ["Department Guidebook","https://discord.gg/ukcr"],
+      ["Department Discord","https://discord.gg/ukcr"]
+    ]
+  },
+
+  // ==================== 6. ABOUT PAGE ====================
+
+  // Top picture
+  aboutImage: "images/about.jpg",
+
+  // About your server
+  about: "London Croydon Roleplay is the largest UK-themed roleplay server in all of ER:LC, dedicated to providing a realistic environment for every player. We bring the Croydon Borough to life with hundreds of custom uniforms and liveries, innersive roleplay, constant server events and realistic well-regulated departments like the Metropolitan Police Service and London Fire Brigade backed by daily full sessions.",
+
+  // Each: [title, description]
+  features: [
+    ["Automated voice dispatch","Describe your dispatch system here."],
+    ["Automated support","Describe your support tools here."]
+  ],
+
+  // Text above the questions
+  questionsIntro: "The things new members ask most. Anything else, ask in our Discord.",
+
+  // Each: [question, answer]
+  faq: [
+    ["How do I join?","Join the Discord and follow the welcome channel."],
+    ["When is the server open?","Put your hours here."]
+  ],
+
+  // Text above the team
+  teamIntro: "A small team that keeps the community thriving.",
+
+  // One block per staff member
+  team: [{"photo":"images/staff1.jpg","name":"Your name","role":"Management","bio":"Short bio."}],
+
+  // "Help run the city" box
+  help: {
+    "title": "Help run the city",
+    "text": "Members who meet our standards are invited to join the team.",
+    "button": "Apply for staff",
+    "url": "https://discord.gg/ukcr"
+  },
+
+  // ==================== 7. PERKS PAGE ====================
+
+  // Headings and free perk cards
+  perks: {
+    "title": "Community perks",
+    "sub": "Rewards for our boosters and active members.",
+    "intro": "Unlocked through activity or by supporting the community on Discord.",
+    "heading": "Earned, not purchased",
+    "cards": [
+      {
+        "icon": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23d946ef'%3E%3Cpath d='M12 2 19 9 12 22 5 9Z'/%3E%3C/svg%3E",
+        "name": "Server Booster",
+        "badge": "Discord Boost",
+        "color": "#d946ef",
+        "text": "Your boost helps keep the community running.",
+        "list": [
+          "Priority release for applications and events",
+          "Access to the VIP lounge",
+          "Image and stream permissions",
+          "Posting in media channels"
+        ],
+        "more": ["Add another perk here"],
+        "extra": [["Boosted once","What one boost unlocks."],["Boosted twice","What two boosts unlock."]]
+      },
+      {
+        "icon": "",
+        "name": "Active Roleplayer",
+        "badge": "In-game hours",
+        "color": "#34d399",
+        "text": "Earned by playing on our server.",
+        "list": ["Request game events","Exclusive chats"],
+        "more": ["Add another perk here"],
+        "extra": [["How to check","Explain how members see their hours."]]
+      }
+    ]
+  },
+
+  // Paid adverts. Leave "link" empty to send buyers to Discord. Remove all items to hide
+  ads: {
+    "title": "Advertise in paid-ads",
+    "intro": "Buy a post in paid-ads and pick your ping level.",
+    "items": [
+      {
+        "name": "No-ping ad",
+        "text": "Posted to paid-ads with no ping.",
+        "color": "#d63cf0",
+        "link": ""
+      },
+      {
+        "name": "@here ad",
+        "text": "Posted to paid-ads with an @here ping.",
+        "color": "#7ef23a",
+        "link": ""
+      },
+      {
+        "name": "@everyone ad",
+        "text": "Posted to paid-ads with an @everyone ping.",
+        "color": "#38c8f0",
+        "link": ""
+      }
+    ]
+  },
+
+  // Sponsored giveaways (works like adverts)
+  giveaways: {
+    "title": "Sponsored giveaways",
+    "intro": "Sponsor a giveaway to promote your community.",
+    "items": [
+      {
+        "name": "No-ping giveaway",
+        "text": "Posted with no ping. You supply the prize and rules.",
+        "color": "#0a84ff",
+        "link": ""
+      },
+      {"name":"@here giveaway","text":"Posted with an @here ping.","color":"#0a84ff","link":""},
+      {
+        "name": "@everyone giveaway",
+        "text": "Posted with an @everyone ping.",
+        "color": "#0a84ff",
+        "link": ""
+      }
+    ]
+  },
+
+  // "How claiming works" box. Each step: [title, description]
+  claim: {
+    "title": "How claiming works",
+    "intro": "Every purchase is handled through a Discord ticket.",
+    "steps": [
+      ["Open a ticket","After buying the gamepass, open a ticket in our Discord."],
+      ["Share proof of purchase","Send a screenshot of the gamepass in your inventory."],
+      ["Receive your purchase","Staff will set it up for you."]
+    ]
+  },
+
+  // ==================== 8. PARTNERSHIP PAGE ====================
+
+  partner: {
+    name: "Melonly",
+    image: "images/partner.jpg",
+    logo: "images/melonly.png",
+    subtitle: "Proud partners of London Croydon Roleplay.",
+    intro: "We're excited to announce our partnership with Melonly. Working together helps us run a smoother, fairer server for everyone.",
+    about: "Melonly is a management service for ER:LC communities, with a live moderator panel, shift and activity tracking, applications and a Discord bot.",
+    buttons: [
+      ["Visit Melonly", "https://melonly.xyz"],
+      ["More information", "https://docs.melonly.xyz"]
+    ],
+    extraTitle: "Using Melonly with us",
+    extraText: "Muted or banned? You can appeal a Discord action through our Melonly form.",
+    signName: "Your name",
+    signRole: "Community Owner"
+  },
+
+  // ==================== 9. FOOTER ====================
+
+  // Text under the logo
+  footerText: "Premier ER:LC roleplay with professional moderation.",
+
+  // Extra credit line
+  credit: "",
+
+  // "Get involved" links
+  links: {
+    "Apply for staff": "https://discord.gg/ukcr",
+    "Appeal a Discord action": "https://melonly.com/forms/7544402171924582400",
+    "Share feedback": "https://discord.gg/ukcr",
+    "Partnership": "#partnership"
+  },
+
+  // ==================== 10. LEGAL PAGES ====================
+
+  // Top picture
+  legalImage: "images/legal.jpg",
+
+  // Date last updated
+  updated: "31 December 2026",
+
+  // Terms of Service. \n starts a new numbered line
+  terms: {
+    "summary": "Plain-language summary of your terms.",
+    "sections": [
+      ["Acceptance","By using this site and our server you agree to these terms."],
+      ["Conduct","Follow our rules, Discord’s and Roblox’s."],
+      ["Purchases","Add your refund rules here."],
+      ["Contact","Open a ticket in our Discord."]
+    ]
+  },
+
+  // Privacy Policy
+  privacy: {
+    "summary": "This site has no accounts or forms.",
+    "sections": [
+      [
+        "What is collected",
+        "Our host may keep standard server logs, and fonts load from Google."
+      ],
+      ["Other services","Discord, Roblox and payment pages have their own policies."],
+      ["Contact","Open a ticket in our Discord."]
+    ]
+  },
+};
