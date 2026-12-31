@@ -47,7 +47,7 @@ Use a transparent background where appropriate. If an icon file is missing or fa
 
 ## Partners
 - `images/partners/melonly-feature-image.jpg` — Melonly partnership page background.
-- `images/partners/melonly-logo.png` — Melonly logo.
+- `images/partners/melonly-logo.webp` — Melonly logo.
 
 ## Legal pages
 - `images/legal/legal-page-hero.jpg` — background for the Terms and Privacy pages.
