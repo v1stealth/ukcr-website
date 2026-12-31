@@ -1,6 +1,6 @@
 const svg=d=>`<span class="ico"><svg viewBox="0 0 24 24">${d}</svg></span>`;
 const I={shield:'<path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/>',flame:'<path d="M12 3c1 5 6 6 6 11a6 6 0 01-12 0c0-3 2-4 3-6 1 2 2 2 3 2 1-2 0-5 0-7z"/>',truck:'<path d="M3 6h11v10H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>',case:'<path d="M4 8h16v11H4zM9 8V5h6v3"/>',list:'<path d="M6 3h12v18H6zM9 8h6M9 12h6M9 16h4"/>',help:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/>'};
-const dIcon=k=>svg(I[{LLE:'shield',FD:'flame',DOT:'truck',CIV:'case'}[k]]||I.shield);
+const dIcon=k=>svg(I[{MET:'shield',LFB:'flame',NH:'truck',CIV:'case',MODP:'shield',LAS:'flame',DVSA:'truck',MRT:'help',TFL:'list'}[k]]||I.shield);
 const head=(h,p,x='')=>`<section class="center"><h2>${h}</h2><p>${p}</p>${x}</section>`;
 const find=()=>head('Find your department','Applications run all the time in our Discord. Pick the one that fits.',`${join}<a class="btn" href="#departments">Browse departments</a>`);
 
@@ -21,7 +21,7 @@ pages.about=()=>`<section class="hero mid" ${bg(S.aboutImage)}><h1>About Us</h1>
 <section><h2>Management</h2><p>${S.teamIntro}</p><br>${team()}</section>
 <section><div class="card"><h2>${S.help.title}</h2><p>${S.help.text}</p><a class="btn w" href="${S.help.url}">${S.help.button}</a></div></section>`;
 
-pages.departments=()=>`<section class="center"><h1>The ${S.short} department directory</h1><p>Pick the one that matches who you want to be in the city.</p></section>${map(S.departments,([k,n,d,s,i])=>`<section class="dept"><div class="pic big" ${bg(i)}><span>● ${k}</span><span>${s}</span></div><h2>${n}</h2><p>${d}</p><a class="btn w apply-dept" href="${(S.departmentApplyLinks||{})[k]||S.discord}">Apply to ${n}</a></section>`)}${find()}`;
+pages.departments=()=>`<section class="center"><h1>The ${S.short} department directory</h1><p>Pick the one that matches who you want to be in the city.</p></section>${map(S.departments,([k,n,d,s,i])=>`<section class="dept"><div class="pic big" ${bg(i)}><span>● ${k}</span><span>${s}</span></div><h2>${n}</h2><p>${d}</p><a class="btn w apply-dept" href="${(S.departmentApplyLinks||{})[k]||S.discord}">Apply to ${n}</a>${(S.departmentServerLinks||{})[k]?'<a class="btn" href="'+S.departmentServerLinks[k]+'">Department server ↗</a>':''}</section>`)}${find()}`;
 go();
 
 const legalPage=(title,key,other,label)=>()=>{const d=S[key];return `<section class="hero mid" ${bg(S.legalImage)}><h1>${title}</h1><p>The ${title.toLowerCase()} for ${S.name}.</p></section>
