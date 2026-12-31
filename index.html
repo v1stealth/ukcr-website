@@ -56,7 +56,5 @@ $('footer').innerHTML=`<h3>${S.name}</h3>${map(Object.entries({...S.socials,...S
 $('#burger').onclick=()=>$('nav').classList.toggle('open');
 addEventListener('hashchange',route);addEventListener('scroll',reveal);route();
 const c=$('canvas'),x=c.getContext('2d');let f=[];
-function size(){c.width=innerWidth;c.height=innerHeight;f=Array.from({length:35},()=>({x:Math.random()*c.width,y:Math.random()*c.height,s:8+Math.random()*16,v:.3+Math.random()*.7}))}
-function snow(){x.clearRect(0,0,c.width,c.height);x.fillStyle='#fff6';for(const p of f){p.y=p.y>c.height?-20:p.y+p.v;p.x+=Math.sin(p.y/40)*.3;x.font=p.s+'px serif';x.fillText('❄',p.x,p.y)}requestAnimationFrame(snow)}
-addEventListener('resize',size);size();if(!matchMedia('(prefers-reduced-motion:reduce)').matches)snow();
+
 </script><script src="fx.js"></script><script src="more.js"></script><script src="final.js"></script></body></html>
