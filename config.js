@@ -88,11 +88,10 @@ window.SITE = {
     "Discord": "https://discord.gg/ukcr",
     "Roblox": "#",
     "TikTok": "https://www.tiktok.com/@ukcr.rp",
-    "YouTube": "#"
   },
 
   // Name shown under each social
-  handles: {"Discord":"discord.gg/ukcr","Roblox":"Your group","TikTok":"@ukcr.rp","YouTube":"@"},
+  handles: {"Discord":"discord.gg/ukcr","Roblox":"Your group","TikTok":"@ukcr.rp"},
 
   // Closing text at the bottom
   story: "Join the Discord to get your roles, meet the community and jump into a scene tonight.",
@@ -128,24 +127,13 @@ window.SITE = {
     ]
   ],
 
-  // Links per department. Short codes must match the ones above
-  deptLinks: {
-    "MET": [
-      ["Department Guidebook","https://discord.gg/ukcr"],
-      ["Department Discord","https://discord.gg/ukcr"]
-    ],
-    "LFB": [
-      ["Department Guidebook","https://discord.gg/ukcr"],
-      ["Department Discord","https://discord.gg/ukcr"]
-    ],
-    "NH": [
-      ["Department Guidebook","https://discord.gg/ukcr"],
-      ["Department Discord","https://discord.gg/ukcr"]
-    ],
-    "CIV": [
-      ["Department Guidebook","https://discord.gg/ukcr"],
-      ["Department Discord","https://discord.gg/ukcr"]
-    ]
+  // Set a separate Discord application link for each department.
+  // Replace each URL with the correct department application link.
+  departmentApplyLinks: {
+    "MET": "https://discord.gg/ukcr",
+    "LFB": "https://discord.gg/ukcr",
+    "NH": "https://discord.gg/ukcr",
+    "CIV": "https://discord.gg/ukcr"
   },
 
   // ==================== 6. ABOUT PAGE ====================
@@ -311,7 +299,6 @@ window.SITE = {
   links: {
     "Apply for staff": "https://discord.gg/ukcr",
     "Appeal a Discord action": "https://melonly.com/forms/7544402171924582400",
-    "Share feedback": "https://discord.gg/ukcr",
     "Partnership": "#partnership"
   },
 
