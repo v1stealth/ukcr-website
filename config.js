@@ -66,7 +66,7 @@ window.SITE = {
 
   // Announcement picture, title and text
   banner: {
-    "image": "images/home/announcement-banner.webp",
+    "image": "images/partners/melonly-feature-image.jp.webp",
     "title": "Our latest partnership and membership",
     "text": "Announce your news here."
   },
@@ -335,7 +335,7 @@ window.SITE = {
 
   partner: {
     name: "Melonly",
-    image: "images/partners/melonly-feature-image.jpg",
+    image: "images/partners/melonly-feature-image.jp.webp",
     logo: "images/partners/melonly-logo.webp",
     subtitle: "Proud partners of London Croydon Roleplay.",
     intro: "We're excited to announce our partnership with Melonly. Working together helps us run a smoother, fairer server for everyone.",
