@@ -69,3 +69,15 @@ return `<section class="hero mid ally" ${bg(p.image)}><h1>${logo(S.logo)} ${S.na
 <section class="post"><p>${p.intro}</p><div class="card"><p>${p.about}</p></div>${map(p.buttons,([t,u],i)=>`<a class="btn ${i?'':'w'}" href="${u}">${t}</a>`)}
 <h3>${p.extraTitle}</h3><p>${p.extraText}</p><div class="end"><p>Thank you, everyone.</p><p><b>${p.signName}</b>, ${p.signRole}</p><small>Questions? <a href="${S.discord}">Reach out on Discord</a>.</small></div></section>`};
 go();
+
+
+// Keep the complete About Us page as the final page definition so earlier
+// page enhancements cannot replace it with a shortened version.
+pages.about=()=>`<section class="hero mid" ${bg(S.aboutImage)}><h1>About Us</h1><p>${S.tagline}</p></section>
+<section><h2>Our server</h2><p>${S.about}</p><br><div class="card facts">${map([['Established',S.since],['Game','ER:LC'],['Join code',S.joinCode],['Server online',S.uptime]],([a,b])=>`<div><small>${a}</small><h3>${b}</h3></div>`)}</div></section>
+<section><h2>Departments</h2>${rows(S.departments)}<a class="more" href="#departments">Explore departments →</a></section>
+<section><h2>Advanced server automation</h2>${map(S.features||[],([t,d])=>`<div class="row one"><b>${t}</b><p>${d}</p></div>`)}</section>
+<section><h2>Questions, answered</h2><p>${S.questionsIntro||'Have a question? Our team can help.'}</p><a class="btn" href="${S.discord}">Open Discord</a><br><br>${map(S.faq||[],([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`)}</section>
+<section><h2>Management</h2><p>${S.teamIntro||''}</p><br>${typeof team==='function'?team():''}</section>
+<section><div class="card"><h2>${S.help.title}</h2><p>${S.help.text}</p><a class="btn w" href="${S.help.url}">${S.help.button}</a></div></section>`;
+go();
