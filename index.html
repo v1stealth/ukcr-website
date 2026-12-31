@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}body{background:#000;color:#fff;font:15px/1.6 Geist,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}p,small{color:#9a9a9a}
+header{position:sticky;top:0;z-index:5;background:#000c;backdrop-filter:blur(12px);display:flex;justify-content:space-between;align-items:center;padding:12px 20px}
+.brand{display:flex;gap:10px;align-items:center}.brand img{width:28px;height:28px;border-radius:6px}
+nav{display:flex;gap:22px}#burger{display:none;background:none;border:0;color:#fff;font-size:22px}
+main,footer{max-width:1040px;margin:auto;padding:0 20px}
+section{padding:56px 0}h1{font-size:clamp(38px,7vw,68px);line-height:1.05;font-weight:600;letter-spacing:-.03em}
+h2{font-size:30px;line-height:1.15;font-weight:600;letter-spacing:-.02em;margin-bottom:14px}
+.center{text-align:center}.btn{display:inline-block;border:1px solid #333;border-radius:99px;padding:9px 20px;margin:14px 6px 0 0;font-weight:500}
+.btn.w{background:#fff;color:#000;border-color:#fff}
+.stats{display:flex;justify-content:center;gap:40px;margin-top:40px}.stats b{display:block;font-size:26px}
+.reveal{font-size:clamp(26px,4.5vw,40px);line-height:1.25;font-weight:600}.reveal span{color:#444;transition:color .3s}.reveal span.on{color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:#0d0d0d;border:1px solid #1e1e1e;border-radius:16px;padding:20px}
+.shot{aspect-ratio:4/3;border-radius:16px;background:#161616 center/cover;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;box-shadow:inset 0 -110px 70px -20px #000}
+.pic{height:150px;border-radius:10px;background:#161616 center/cover;margin-bottom:14px}
+.tabs button{background:none;border:0;color:#888;font:inherit;padding:8px 14px;border-radius:8px}.tabs button.on{background:#1c1c1c;color:#fff}
+details{border-bottom:1px solid #1e1e1e;padding:16px 0}summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between}summary:after{content:"+"}[open] summary:after{content:"×"}
+footer{border-top:1px solid #1a1a1a;padding-block:40px}footer a{display:inline-block;margin:10px 18px 0 0;color:#aaa}
+canvas{position:fixed;inset:0;pointer-events:none;z-index:4}
+@media(max-width:700px){#burger{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:#000;padding:10px 20px 20px;flex-direction:column}nav.open{display:flex}}
+</style><link rel="stylesheet" href="fx.css"></head><body>
+<header><a class="brand" href="#home"></a><button id="burger" aria-label="Menu">☰</button><nav></nav></header>
+<main></main><footer></footer><canvas></canvas>
+<script src="config.js"></script>
+<script>
+const S=SITE,$=q=>document.querySelector(q),map=(a,f)=>a.map(f).join('');
+const join=`<a class="btn w" href="${S.discord}">Join Discord</a>`;
+const bg=u=>`style="background-image:url('${u}')"`;
+const depts=()=>`<div class="grid">${map(S.departments,([k,n,d,s,i])=>`<div class="card"><div class="pic" ${bg(i)}></div><small>${k}, ${s}</small><h3>${n}</h3><p>${d}</p><a class="btn" href="${S.discord}">Apply to ${k}</a></div>`)}</div>`;
+const pages={
+home:()=>`<section class="center"><h1>${S.name}</h1><p>${S.tagline}</p>${join}<a class="btn" href="#about">About us</a>
+<div class="stats"><div><small>Discord members</small><b id="members">…</b></div><div><small>Uptime</small><b>${S.uptime}</b></div></div></section>
+<section class="center"><div class="reveal">${map(S.intro.split(' '),w=>`<span>${w}</span> `)}</div></section>
+<section><h2>Life in ${S.short}</h2><div class="grid">${map(S.gallery,([i,t,d])=>`<div class="shot" ${bg(i)}><h3>${t}</h3><small>${d}</small></div>`)}</div></section>
+<section><h2>Find your department</h2>${depts()}</section>
+<section class="center"><h2>Your story starts in ${S.short}</h2>${join}</section>`,
+about:()=>`<section><h1>About us</h1><p>${S.about}</p><div class="stats"><div><small>Established</small><b>${S.since}</b></div><div><small>Game</small><b>ER:LC</b></div><div><small>Join code</small><b id="code">${S.joinCode}</b></div></div></section>
+<section><h2>Management</h2></section>
+<section><h2>Questions</h2>${map(S.faq,([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`)}</section>`,
+departments:()=>`<section><h1>Departments</h1><br>${depts()}</section>`,
+store:()=>''};
+let live={};
+function paint(){for(const [id,v] of [['members',live.members],['players',live.players],['code',live.joinCode]]){const e=$('#'+id);if(e&&v!=null)e.textContent=v}}
+function reveal(){document.querySelectorAll('.reveal span').forEach(s=>s.classList.toggle('on',s.getBoundingClientRect().top<innerHeight*.75))}
+function route(){const p=location.hash.slice(1),k=pages[p]?p:'home';$('main').innerHTML=pages[k]();$('nav').classList.remove('open');scrollTo(0,0);
+paint();reveal()}
+document.title=S.name;
+$('.brand').innerHTML=`<img src="${S.logo}" alt="" onerror="this.remove()"> ${S.short}`;
+$('nav').innerHTML=map([['home','Home'],['about','About Us'],['departments','Departments'],['store','Perks']],([h,t])=>`<a href="#${h}">${t}</a>`)+`<a href="${S.discord}">Join Discord</a>`;
+$('footer').innerHTML=`<h3>${S.name}</h3>${map(Object.entries({...S.socials,...S.links}),([t,u])=>`<a href="${u}">${t}</a>`)}<p>Not affiliated with Roblox Corporation or Police Roleplay Community.</p>`;
+$('#burger').onclick=()=>$('nav').classList.toggle('open');
+addEventListener('hashchange',route);addEventListener('scroll',reveal);route();
+const c=$('canvas'),x=c.getContext('2d');let f=[];
+function size(){c.width=innerWidth;c.height=innerHeight;f=Array.from({length:35},()=>({x:Math.random()*c.width,y:Math.random()*c.height,s:8+Math.random()*16,v:.3+Math.random()*.7}))}
+function snow(){x.clearRect(0,0,c.width,c.height);x.fillStyle='#fff6';for(const p of f){p.y=p.y>c.height?-20:p.y+p.v;p.x+=Math.sin(p.y/40)*.3;x.font=p.s+'px serif';x.fillText('❄',p.x,p.y)}requestAnimationFrame(snow)}
+addEventListener('resize',size);size();if(!matchMedia('(prefers-reduced-motion:reduce)').matches)snow();
+</script><script src="fx.js"></script><script src="more.js"></script><script src="final.js"></script></body></html>
