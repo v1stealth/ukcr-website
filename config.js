@@ -287,17 +287,7 @@ window.SITE = {
         "text": "Promote your post with an @everyone notification.",
         "color": "#0a84ff",
         "link": "https://www.roblox.com/catalog/97380532917707/UKCR-Everyone-Ping"
-      }      },
-      {
-        "icon": "",
-        "name": "Active Roleplayer",
-        "badge": "250 In-game hours",
-        "color": "#34d399",
-        "text": "Earned by playing on our server.",
-        "list": ["Perk 1","Perk 2"],
-        "more": ["Add another perk here"],
-        "extra": [["How to check"," Check yours with /playtime-me."]]
-
+      }
     ]
   },
 
