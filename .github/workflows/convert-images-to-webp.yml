@@ -1,0 +1,112 @@
+name: Convert images to WebP
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "images/**"
+      - ".github/workflows/convert-images-to-webp.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: webp-image-conversion
+  cancel-in-progress: false
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install image converter
+        run: python -m pip install --upgrade Pillow
+
+      - name: Convert JPG and PNG images and update references
+        shell: bash
+        run: |
+          python <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          import subprocess
+          import sys
+
+          root = Path(".")
+          image_root = root / "images"
+          extensions = {".jpg", ".jpeg", ".png"}
+          replacements = {}
+          converted = []
+          errors = []
+
+          for source in sorted(image_root.rglob("*")):
+              if not source.is_file() or source.suffix.lower() not in extensions:
+                  continue
+
+              target = source.with_suffix(".webp")
+              if target.exists():
+                  errors.append(f"Refusing to overwrite existing file: {target}")
+                  continue
+
+              try:
+                  with Image.open(source) as original:
+                      original.load()
+                      if original.mode in ("RGBA", "LA") or "transparency" in original.info:
+                          image = original.convert("RGBA")
+                      else:
+                          image = original.convert("RGB")
+                      image.save(target, "WEBP", quality=82, method=6)
+                  replacements[source.as_posix()] = target.as_posix()
+                  converted.append((source, target))
+                  print(f"Converted {source} -> {target} ({source.stat().st_size} -> {target.stat().st_size} bytes)")
+              except Exception as exc:
+                  errors.append(f"Could not convert {source}: {exc}")
+
+          if errors:
+              for error in errors:
+                  print(f"ERROR: {error}", file=sys.stderr)
+              # Keep all original images and avoid changing site references on a partial conversion.
+              for _, target in converted:
+                  target.unlink(missing_ok=True)
+              sys.exit(1)
+
+          text_suffixes = {".js", ".css", ".html", ".md", ".txt", ".json", ".yml", ".yaml"}
+          for path in root.rglob("*"):
+              if not path.is_file() or ".git" in path.parts or path.suffix.lower() not in text_suffixes:
+                  continue
+              try:
+                  text = path.read_text(encoding="utf-8")
+              except UnicodeDecodeError:
+                  continue
+              updated = text
+              for old, new in replacements.items():
+                  updated = updated.replace(old, new)
+              if updated != text:
+                  path.write_text(updated, encoding="utf-8")
+                  print(f"Updated references in {path}")
+
+          for source, _ in converted:
+              source.unlink()
+
+          print(f"Successfully converted {len(converted)} images.")
+          PY
+
+      - name: Commit WebP images and updated references
+        run: |
+          if [[ -n "$(git status --porcelain)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "Convert site images to WebP"
+            git push
+          else
+            echo "No image changes to commit."
+          fi
