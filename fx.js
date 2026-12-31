@@ -1,5 +1,5 @@
 // Animations and the fuller page layouts
-S.hero ??= "images/hero.jpg";
+S.hero ??= "images/home/home-hero.webp";
 S.features ??= [["Automated voice dispatch","Describe your dispatch system here."],["Automated support","Describe your support tools here."]];
 const hero=(t,p,extra='',cls='')=>`<section class="hero ${cls}" ${bg(S.hero)}><h1>${t}</h1><p>${p}</p>${extra}</section>`;
 const rows=a=>map(a,([k,t,d])=>`<a class="row" href="#departments"><small>${k}</small><div><b>${t}</b><p>${d}</p></div></a>`);
