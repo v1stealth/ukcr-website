@@ -26,6 +26,21 @@ You can upload JPG, PNG or WebP files. If you use a different extension, update 
 - `images/departments/mrt-mountain-rescue-team.jpg` — MRT card and department header.
 - `images/departments/tfl-transport-for-london.jpg` — TFL card and department header.
 
+### Optional custom department icons
+The small symbols above department names can be replaced with your own uploaded image files. The paths are already listed in `config.js` under `departmentIcons`. Upload square PNG, JPG or WebP images to these exact paths:
+
+- `images/departments/icons/met-icon.png` — Metropolitan Police (MET).
+- `images/departments/icons/lfb-icon.png` — London Fire Brigade (LFB).
+- `images/departments/icons/nh-icon.png` — National Highways (NH).
+- `images/departments/icons/civ-icon.png` — Civilian Businesses (CIV).
+- `images/departments/icons/modp-icon.png` — Ministry of Defence Police (MODP).
+- `images/departments/icons/las-icon.png` — London Ambulance Service (LAS).
+- `images/departments/icons/dvsa-icon.png` — Driver & Vehicle Standards Agency (DVSA).
+- `images/departments/icons/mrt-icon.png` — Mountain Rescue Team (MRT).
+- `images/departments/icons/tfl-icon.png` — Transport for London (TFL).
+
+Use a transparent background where appropriate. If an icon file is missing or fails to load, the website automatically shows its built-in symbol instead. To use the built-in symbol intentionally, set that department's value to an empty string in `config.js`.
+
 ## About and team
 - `images/about/about-hero.jpg` — About page background.
 - `images/team/staff-01-ace-chairman.jpg` — first staff profile photo (only used when a staff profile is added to `config.js`).
