@@ -166,6 +166,20 @@ window.SITE = {
     ]
   ],
 
+  // Optional custom square icon images for department cards (PNG, JPG or WebP).
+  // Upload each image to the matching path. Leave "" to use the built-in symbol.
+  departmentIcons: {
+    "MET": "images/departments/icons/met-icon.png",
+    "LFB": "images/departments/icons/lfb-icon.png",
+    "NH": "images/departments/icons/nh-icon.png",
+    "CIV": "images/departments/icons/civ-icon.png",
+    "MODP": "images/departments/icons/modp-icon.png",
+    "LAS": "images/departments/icons/las-icon.png",
+    "DVSA": "images/departments/icons/dvsa-icon.png",
+    "MRT": "images/departments/icons/mrt-icon.png",
+    "TFL": "images/departments/icons/tfl-icon.png"
+  },
+
   // Set a separate Discord application link for each department.
   // Replace the new department URLs when their application links are ready.
   departmentApplyLinks: {
