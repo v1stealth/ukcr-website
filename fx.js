@@ -26,10 +26,11 @@ reveal=()=>{const r=$('.reveal');if(!r)return;const b=r.getBoundingClientRect(),
 addEventListener('scroll',reveal,{passive:true});
 
 const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('in',e.isIntersecting)),{threshold:.12,rootMargin:'0px 0px -4% 0px'});
-function animate(){document.querySelectorAll('main section > h1,main section > h2,main section > p,main section > .grid,main section > .card,main section > .reveal,main section > .btn,main section > .shot,main section > .dept,main section > .facts,footer > *').forEach((e,i)=>{e.classList.add('rise');e.style.transitionDelay=(i%3)*45+'ms';io.observe(e)});document.querySelectorAll('.btn,.card,.shot,.pic,.face,button,nav a,footer .icons a').forEach(e=>e.classList.add('hover-effect'));paint();reveal()}
+function animate(){document.querySelectorAll('main section > h1,main section > h2,main section > p,main section > .grid,main section > .card,main section > .reveal,main section > .btn,main section > .shot,main section > .dept,main section > .facts,footer > *').forEach((e,i)=>{e.classList.add('rise');e.style.transitionDelay=(i%3)*45+'ms';io.observe(e)});paint();reveal()}
 const baseRoute=route;removeEventListener('hashchange',route);
 function go(){const run=()=>{baseRoute();animate()};document.startViewTransition?document.startViewTransition(run).ready.catch(()=>{}):run()}
 addEventListener('hashchange',go);
+document.addEventListener('click',e=>{const a=e.target.closest('a[href="#about"]');if(!a)return;e.preventDefault();if(location.hash!=='#about')location.hash='#about';else go()});
 $('footer').insertAdjacentHTML('beforeend',`<div class="mark">${S.short}</div>`);
 go();
 
