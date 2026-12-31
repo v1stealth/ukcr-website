@@ -211,7 +211,7 @@ window.SITE = {
   teamIntro: "A small team that keeps the community thriving.",
 
   // One block per staff member
-  team: [], // Add staff profiles here; empty list hides the team cards.
+  team: [{"photo":"images/team/staff-01-ace-chairman.jpg","name":"Ace","role":"Chairman","bio":"Short bio."}],
 
   // "Help run the city" box
   help: {
@@ -236,17 +236,20 @@ window.SITE = {
         "badge": "Discord Boost",
         "color": "#d946ef",
         "text": "Your boost helps keep the community running.",
-        "list": [
-          "Exotic Car Permissions",
-          "Pistol Permissions",
-          "Image & GIF permissions",
-          "Early Previews",
-          "VC Soundboard Access",
-          "Exclusive Channels"
-        ],
-        "more": ["Access to the VIP lounge"], 
+        "list": ["Exotic Car Permissions","Pistol Permissions","Image & GIF permissions","Early Previews","VC Soundboard Access","Exclusive Channels"],
+        "more": ["Access to the VIP lounge"],
         "extra": []
       },
+      {
+        "icon": "",
+        "name": "Active Roleplayer",
+        "badge": "250 In-game hours",
+        "color": "#34d399",
+        "text": "Earned by playing on our server.",
+        "list": ["Perk 1", "Perk 2"],
+        "more": ["Add another perk here"],
+        "extra": [["How to check", "Check yours with /playtime-me."]]
+      }
     ]
   },
 
