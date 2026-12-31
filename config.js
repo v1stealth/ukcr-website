@@ -45,7 +45,8 @@ window.SITE = {
 
   // ==================== 3. HOME PAGE: photo gallery ====================
 
-  // 4 boxes, each: [picture, title, description]
+  // Each box has its OWN picture path: [picture, title, description].
+  // Change the first value in any row to give that box a different image.
   gallery: [
     ["images/home/gallery-01-staff-on-duty.jpg","On duty staff","Trained staff and mod calls that get answered."],
     ["images/home/gallery-02-life-in-croydon.jpg","A day in the city","Events that bring everyone outside."],
@@ -94,7 +95,7 @@ window.SITE = {
   },
 
   // Name shown under each social
-  handles: {"Discord":"discord.gg/ukcr","Roblox":"https://www.roblox.com/communities/32429714/UKCR-UK-London-Croydon-Roleplay#!/about","TikTok":"@ukcr.rp"},
+  handles: {"Discord":"discord.gg/ukcr","Roblox":"Official UKCR Roblox community","TikTok":"@ukcr.rp"},
 
   // Closing text at the bottom
   story: "Join the Discord to get your roles, meet the community and jump into a scene at anytime.",
