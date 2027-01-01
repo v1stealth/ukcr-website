@@ -37,17 +37,7 @@ function seasonalSize(){c.width=innerWidth;c.height=innerHeight;const count=Math
 function drawSeasonal(){if(!seasonalEnabled||matchMedia("(prefers-reduced-motion: reduce)").matches){c.style.display="none";return;}if(!["","#home","#store"].includes(location.hash)){c.style.display="none";x.clearRect(0,0,c.width,c.height);requestAnimationFrame(drawSeasonal);return;}c.style.display="block";x.clearRect(0,0,c.width,c.height);for(const p of f){p.y=p.y>c.height+24?-24:p.y+p.v;p.x+=Math.sin(p.y/45+p.w)*.35;p.a+=.012;x.save();x.translate(p.x,p.y);x.rotate(p.a);if(seasonalTheme==="winter"){x.strokeStyle="#fff9";x.lineWidth=1;x.beginPath();for(let j=0;j<6;j++){x.rotate(Math.PI/3);x.moveTo(0,0);x.lineTo(0,p.s);x.moveTo(0,p.s*.55);x.lineTo(p.s*.25,p.s*.8);x.moveTo(0,p.s*.55);x.lineTo(-p.s*.25,p.s*.8);}x.stroke();}else if(seasonalTheme==="spring"){x.fillStyle="#ff9fc8bb";x.beginPath();x.ellipse(0,0,p.s*.35,p.s*.8,0,0,Math.PI*2);x.fill();}else if(seasonalTheme==="summer"){x.fillStyle="#ffe58acc";x.beginPath();x.arc(0,0,1.5+p.s*.12,0,Math.PI*2);x.fill();x.strokeStyle="#ffe58a77";x.beginPath();x.moveTo(0,-p.s);x.lineTo(0,-p.s*.55);x.moveTo(0,p.s);x.lineTo(0,p.s*.55);x.moveTo(-p.s,0);x.lineTo(-p.s*.55,0);x.moveTo(p.s,0);x.lineTo(p.s*.55,0);x.stroke();}else if(seasonalTheme==="autumn"){x.fillStyle="#e99a45cc";x.beginPath();x.moveTo(0,-p.s);x.quadraticCurveTo(p.s,p.s*.2,0,p.s);x.quadraticCurveTo(-p.s*.7,p.s*.2,0,-p.s);x.fill();x.strokeStyle="#8b4d25";x.beginPath();x.moveTo(0,-p.s*.7);x.lineTo(0,p.s*.7);x.stroke();}x.restore();}requestAnimationFrame(drawSeasonal);}
 seasonalSize();addEventListener("resize",seasonalSize);drawSeasonal();
 
-// outlined six-arm snowflakes that drift and turn
-f.forEach(p=>p.a=Math.random()*6);
-snow=()=>{x.clearRect(0,0,c.width,c.height);x.strokeStyle='#fff7';x.lineWidth=1;
-for(const p of f){p.y=p.y>c.height+20?-20:p.y+p.v;p.x+=Math.sin(p.y/45)*.35;p.a=(p.a||0)+.004;const r=p.s/2;x.save();x.translate(p.x,p.y);x.rotate(p.a);x.beginPath();
-for(let i=0;i<6;i++){x.rotate(Math.PI/3);x.moveTo(0,0);x.lineTo(0,r);x.moveTo(0,r*.55);x.lineTo(r*.28,r*.82);x.moveTo(0,r*.55);x.lineTo(-r*.28,r*.82)}x.stroke();x.restore()}requestAnimationFrame(snow)};
-go();
-
-$('main').addEventListener('click',e=>{const k=e.target.dataset.go;if(k)document.getElementById('s-'+k).scrollIntoView({behavior:'smooth'})});
-// snow only on Home and Perks, as in the recording
-const snowOn=()=>c.style.display=['','#home','#store'].includes(location.hash)?'':'none';
-addEventListener('hashchange',snowOn);snowOn();
+// Seasonal animation is disabled in config.js; no legacy snow loop is started.
 
 // header: Discord button on the right, highlight the current page, solid once scrolled
 $('header').insertAdjacentHTML('beforeend',`<a class="btn w top-join" href="${S.discord}">Join Discord</a>`);
