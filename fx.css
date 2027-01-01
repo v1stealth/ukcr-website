@@ -146,3 +146,45 @@ header.solid{background:rgba(0,0,0,.58)!important;backdrop-filter:blur(12px);-we
 @media(max-width:700px){
   header.solid,header:has(nav.open){background:rgba(0,0,0,.68)!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 }
+
+/* Consistent neutral treatment for every uploaded department icon. */
+.dc .top .dept-icon{
+  display:inline-grid!important;
+  flex:0 0 40px!important;
+  width:40px!important;
+  height:40px!important;
+  margin:0!important;
+  padding:0!important;
+  place-items:center!important;
+  overflow:visible!important;
+  background:transparent!important;
+  background-color:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+.dc .top .dept-icon img{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  max-width:100%!important;
+  max-height:100%!important;
+  margin:0!important;
+  padding:0!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  transform:none!important;
+  opacity:1!important;
+  visibility:visible!important;
+  mix-blend-mode:normal!important;
+  filter:none!important;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+.dc .top .dept-icon-fallback{
+  width:100%!important;
+  height:100%!important;
+  place-items:center!important;
+}
