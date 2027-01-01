@@ -218,8 +218,13 @@ window.SITE = {
 
   // Each: [title, description]
   features: [
-    ["Automated voice dispatch","Describe your dispatch system here."],
-    ["Automated support","Describe your support tools here."]
+    ["Accounts", ["Discord login and Roblox verification", "Roleplay profiles with character switching", "DVLA licence lookup."]],
+    ["Shifts", ["Start, pause and end shifts, with weekly quotas and leaderboards", "Auto shifts from in-game commands", "Leave of Absence, and quota strikes (MET & LFB)", "Mass and service shifts, with reminders"]],
+    ["Staff and HR", ["Promotions, demotions, infractions and revokes", "Role backups and role-change logs", "Command and staff reviews, trainee pipeline", "Chain of command"]],
+    ["Databases", ["Officer databases (MET, LFB) with warrant and collar numbers"]],
+    ["Support", ["Multi-department tickets with web transcripts", "Applications portal and community config"]],
+    ["Operations", ["CAD/FMS console with 999 call sync (MET & LFB only)", "Live map, units list with Green/Amber/Red status", "PNC search, warrants, BOLO and ANPR", "LFB radio and crewing, autopager, incident reports", "Dispatch, MDT and mafias are currently off"]],
+    ["Game link", ["Live players and calls, in-game commands"]]
   ],
 
   // Text above the team
