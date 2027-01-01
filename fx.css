@@ -104,7 +104,7 @@ section{padding:36px 0}.hero{padding-bottom:32px}h2{font-size:28px}
 @media(prefers-reduced-motion:reduce){.rise{opacity:1;translate:0 0;transition:none;will-change:auto}}
 
 /* Custom uploaded department icons: square artwork sized to the existing icon slot. */
-.dept-icon{overflow:hidden;padding:5px;background:#000!important;border:0!important;box-shadow:none!important}.dept-icon img{display:block;width:100%;height:100%;object-fit:contain;border-radius:0;background:#000!important;border:0!important;box-shadow:none!important}
+.dept-icon{display:inline-grid;place-items:center;overflow:visible;padding:0;background:transparent!important;background-color:transparent!important;border:0!important;box-shadow:none!important}.dept-icon img{display:block;width:100%;height:100%;object-fit:contain;border-radius:0;background:transparent!important;background-color:transparent!important;border:0!important;box-shadow:none!important;filter:none}
 
 .dept-icon .dept-icon-fallback{display:none}.dept-icon.failed img{display:none}.dept-icon.failed .dept-icon-fallback{display:grid}
 
@@ -118,3 +118,6 @@ section{padding:36px 0}.hero{padding-bottom:32px}h2{font-size:28px}
 
 /* Compact the Melonly logo wherever it is rendered on the site. */
 img[src*="melonly"]{width:32px!important;height:32px!important;max-width:32px!important;max-height:32px!important;object-fit:contain!important;vertical-align:middle}
+
+/* Department icon artwork must retain its original alpha transparency in every card context. */
+.dc .top .dept-icon,.dc .top .dept-icon img,.dept-icon,.dept-icon img{background:transparent!important;background-color:transparent!important;border-color:transparent!important;box-shadow:none!important;filter:none!important}
