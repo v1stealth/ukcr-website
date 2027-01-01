@@ -66,7 +66,9 @@ go();
 // partnership page
 pages.partnership=()=>{const p=S.partner,logo=u=>`<img src="${u}" alt="" onerror="this.remove()">`;
 return `<section class="hero mid ally" ${bg(p.image)}><h1>${logo(S.logo)} ${S.name} &amp; ${p.name} ${logo(p.logo)}</h1><p>${p.subtitle}</p></section>
-<section class="post"><p>${p.intro}</p><div class="card"><p>${p.about}</p></div>${map(p.buttons,([t,u],i)=>`<a class="btn ${i?'':'w'}" href="${u}">${t}</a>`)}
+<section class="post"><p>${p.intro}</p><div class="card"><p>${p.about}</p></div>
+<h3>What Melonly brings to a community</h3><div class="partner-features">${map(p.highlights||[],([t,d])=>`<div class="card"><h3>${t}</h3><p>${d}</p></div>`)}</div>
+<p class="partner-note">${p.featureNote||''}</p><div class="partner-actions">${map(p.buttons,([t,u],i)=>`<a class="btn ${i?'':'w'}" href="${u}">${t}</a>`)}</div>
 <h3>${p.extraTitle}</h3><p>${p.extraText}</p><div class="end"><p>Thank you, everyone.</p><p><b>${p.signName}</b>, ${p.signRole}</p><small>Questions? <a href="${S.discord}">Reach out on Discord</a>.</small></div></section>`};
 go();
 
