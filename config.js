@@ -67,8 +67,8 @@ window.SITE = {
   // Announcement picture, title and text
   banner: {
     "image": "images/home/announcement-banner.webp",
-    "title": "Our latest partnership and membership",
-    "text": "Announce your news here."
+    "title": "Our latest partnership",
+    "text": "UKCR x Melonly"
   },
 
   // Each: [button text, link]
