@@ -11,7 +11,7 @@ pages.home=()=>{const t=document.createElement('div');t.innerHTML=oldHome();
  return t.innerHTML};
 pages.about=()=>hero('About Us',S.tagline,'','mid')+`<section><h2>Our server</h2><p>${S.about}</p><br><div class="card facts">${map([['Established',S.since],['Game','ER:LC'],['Join code',`<span id="code">${S.joinCode}</span>`],['Server online',S.uptime]],([a,b])=>`<div><small>${a}</small><h3>${b}</h3></div>`)}</div></section>
 <section><h2>Departments</h2>${rows(S.departments)}</section>
-${S.features&&S.features.length?`<section><h2>Advanced server automation</h2>${map(S.features,([t,d])=>`<div class="row one"><div><b>${t}</b><p>${d}</p></div></div>`)}</section>`:""}
+${S.features&&S.features.length?`<section><h2>Accounts, shifts and server systems</h2>${map(S.features,([t,d])=>`<div class="row one feature-group"><div><b>${t}</b><ul>${map(d,item=>`<li>${item}</li>`)}</ul></div></div>`)}</section>`:""}
 <section><h2>Management</h2></section>
 <section><h2>Questions</h2>${map(S.faq,([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`)}</section>`;
 pages.departments=()=>`<section class="center"><h1>The ${S.short} department directory</h1><p>Pick the one that matches who you want to be in the city.</p></section>`+map(S.departments,([k,n,d,s,i])=>`<section class="dept"><div class="pic big" ${bg(i)}><span>● ${k}</span><span>${s}</span></div><h2>${n}</h2><p>${d}</p>${map(['Department Guidebook','Department Discord'],l=>`<a class="row one" href="${S.discord}">${l} ↗</a>`)}<a class="btn w" href="${S.discord}">Apply to ${k}</a></section>`);
