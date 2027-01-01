@@ -16,7 +16,7 @@ ${head('Your story starts in '+S.short,S.story,`${join}`)}`;
 pages.about=()=>`<section class="hero mid" ${bg(S.aboutImage)}><h1>About Us</h1><p>${S.tagline}</p></section>
 <section><h2>Our server</h2><p>${S.about}</p><br><div class="card facts">${map([['Established',S.since],['Game','ER:LC'],['Join code',S.joinCode],['Server online',S.uptime]],([a,b])=>`<div><small>${a}</small><h3>${b}</h3></div>`)}</div></section>
 <section><h2>Departments</h2>${rows(S.departments)}<a class="more" href="#departments">Explore departments →</a></section>
-<section><h2>Advanced server automation</h2>${map(S.features,([t,d])=>`<div class="row one"><b>${t}</b><p>${d}</p></div>`)}</section>
+<section><h2>Accounts, shifts and server systems</h2>${map(S.features,([t,d])=>`<div class="row one feature-group"><div><b>${t}</b><ul>${map(d,item=>`<li>${item}</li>`)}</ul></div></div>`)}</section>
 <section><h2>Questions, answered</h2><p>${S.questionsIntro}</p><a class="btn" href="${S.discord}">Open Discord</a><br><br>${map(S.faq,([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`)}</section>
 <section><h2>Management</h2><p>${S.teamIntro}</p><br>${team()}</section>
 <section><div class="card"><h2>${S.help.title}</h2><p>${S.help.text}</p><a class="btn w" href="${S.help.url}">${S.help.button}</a></div></section>`;
@@ -76,7 +76,7 @@ go();
 pages.about=()=>`<section class="hero mid" ${bg(S.aboutImage)}><h1>About Us</h1><p>${S.tagline}</p></section>
 <section><h2>Our server</h2><p>${S.about}</p><br><div class="card facts">${map([['Established',S.since],['Game','ER:LC'],['Join code',S.joinCode],['Server online',S.uptime]],([a,b])=>`<div><small>${a}</small><h3>${b}</h3></div>`)}</div></section>
 <section><h2>Departments</h2>${rows(S.departments)}<a class="more" href="#departments">Explore departments →</a></section>
-<section><h2>Advanced server automation</h2>${map(S.features||[],([t,d])=>`<div class="row one"><b>${t}</b><p>${d}</p></div>`)}</section>
+<section><h2>Accounts, shifts and server systems</h2>${map(S.features||[],([t,d])=>`<div class="row one feature-group"><div><b>${t}</b><ul>${map(d,item=>`<li>${item}</li>`)}</ul></div></div>`)}</section>
 <section><h2>Questions, answered</h2><p>${S.questionsIntro||'Have a question? Our team can help.'}</p><a class="btn" href="${S.discord}">Open Discord</a><br><br>${map(S.faq||[],([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`)}</section>
 <section><h2>Management</h2><p>${S.teamIntro||''}</p><br>${typeof team==='function'?team():''}</section>
 <section><div class="card"><h2>${S.help.title}</h2><p>${S.help.text}</p><a class="btn w" href="${S.help.url}">${S.help.button}</a></div></section>`;
