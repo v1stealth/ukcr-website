@@ -125,6 +125,13 @@ img[src*="melonly"]{width:32px!important;height:32px!important;max-width:32px!im
 /* Melonly partnership feature cards */
 .partner-features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0 14px}.partner-features .card{margin:0;padding:16px}.partner-features h3{margin:0 0 8px;font-size:16px}.partner-features p{margin:0;color:#aaa;line-height:1.6}.partner-note{font-size:12px;color:#888;line-height:1.5;margin:12px 0 20px}.partner-actions{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px}@media(max-width:600px){.partner-features{grid-template-columns:1fr}}
 
-/* Remove light/white matte around department artwork by blending it into the dark card. */
-.dc .top .dept-icon{background:#000!important;background-color:#000!important;border:0!important;box-shadow:none!important;border-radius:0!important;overflow:hidden}
-.dc .top .dept-icon img{mix-blend-mode:multiply!important;background:transparent!important;background-color:transparent!important;object-fit:contain!important;filter:none!important}
+
+
+/* Restore full-colour department artwork; never blend the image into the card background. */
+.dc .top .dept-icon{background:transparent!important;background-color:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important}
+.dc .top .dept-icon img{display:block!important;width:100%!important;height:100%!important;object-fit:contain!important;opacity:1!important;visibility:visible!important;mix-blend-mode:normal!important;filter:none!important;background:transparent!important;border:0!important;box-shadow:none!important}
+
+/* Make the UKCR mark in the top-left header easier to see. */
+header .brand{gap:12px;min-height:48px;font-weight:600;letter-spacing:.02em}
+header .brand img{display:block;width:48px!important;height:48px!important;max-width:48px!important;max-height:48px!important;object-fit:contain;border-radius:8px}
+@media(max-width:700px){header .brand img{width:42px!important;height:42px!important;max-width:42px!important;max-height:42px!important}}
