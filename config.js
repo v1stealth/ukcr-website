@@ -343,8 +343,16 @@ window.SITE = {
     image: "images/partners/melonly-feature-image.jp.webp",
     logo: "images/partners/melonly-logo.webp",
     subtitle: "Proud partners of London Croydon Roleplay.",
-    intro: "We're excited to announce our partnership with Melonly. Working together helps us run a smoother, fairer server for everyone.",
-    about: "Melonly is a management service for ER:LC communities, with a live moderator panel, shift and activity tracking, applications and a Discord bot.",
+    intro: "We're proud to partner with Melonly, a platform built to help Roblox and ER:LC communities organise their teams, support their members and manage day-to-day server operations. Its connected tools bring moderation, staff activity, departments and community applications together, helping teams work from one organised place.",
+    about: "Melonly combines a live Moderator Panel, Discord integration and ER:LC tools with resources for staff and community management. Staff can review player information, create and search moderation logs, view live game activity when the ER:LC integration is connected, and access key team tools without having to jump between multiple systems. Community members can also use supported features for verification, applications, appeals and playtime information.",
+    highlights: [
+      ["Moderation and player records", "The Moderator Panel brings player profiles, moderation logs and staff tools together. Teams can create, search and review records, helping staff keep decisions organised and easier to follow."],
+      ["Staff activity and shifts", "Staff can start and end shifts, take breaks and review their activity. Melonly can track shift duration and activity requirements, with reports and leaderboards helping teams understand how their staff are contributing."],
+      ["Applications and appeals", "Communities can build tailored application forms, review responses and manage their application process. Melonly also supports ban appeal forms, with configurable review stages and role actions."],
+      ["Departments and roleplay tools", "Custom department rosters and department announcements help organise different teams. Its roleplay CAD and ER:LC tools can bring useful server information and staff workflows into the same platform."],
+      ["Discord and ER:LC integration", "The Melonly Discord bot connects community workflows with Discord, including supported moderation, shift, verification and playtime commands. When an ER:LC server is connected, staff can access live player information, game logs and permitted server commands."]
+    ],
+    featureNote: "Available tools depend on the community's setup, connected integrations, permissions and Melonly plan. Not every feature is enabled on every server.",
     buttons: [
       ["Visit Melonly", "https://melonly.xyz"],
       ["More information", "https://discord.com/channels/1299037598500655145/1551173121502089246"]
