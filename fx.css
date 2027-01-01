@@ -135,3 +135,14 @@ img[src*="melonly"]{width:32px!important;height:32px!important;max-width:32px!im
 header .brand{gap:12px;min-height:48px;font-weight:600;letter-spacing:.02em}
 header .brand img{display:block;width:48px!important;height:48px!important;max-width:48px!important;max-height:48px!important;object-fit:contain;border-radius:8px}
 @media(max-width:700px){header .brand img{width:42px!important;height:42px!important;max-width:42px!important;max-height:42px!important}}
+
+
+/* Tighten the department icon image framing without recolouring the artwork. */
+.dc .top .dept-icon{overflow:hidden!important;background:transparent!important;border:0!important;box-shadow:none!important}
+.dc .top .dept-icon img{transform:scale(1.12);transform-origin:center;mix-blend-mode:normal!important;filter:none!important}
+
+/* Let the page show subtly through the sticky header after scrolling. */
+header.solid{background:rgba(0,0,0,.58)!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+@media(max-width:700px){
+  header.solid,header:has(nav.open){background:rgba(0,0,0,.68)!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+}
