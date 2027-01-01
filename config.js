@@ -30,7 +30,7 @@ window.SITE = {
   members: "13500",
 
   // Seasonal visual effect. Toggle enabled and choose winter, spring, summer, autumn, or none.
-  seasonalEffect: { enabled: true, theme: "winter", density: 35 },
+  seasonalEffect: { enabled: false, theme: "none", density: 0 },
 
   // ==================== 2. HOME PAGE: top screen ====================
 
@@ -260,16 +260,7 @@ window.SITE = {
         "more": ["Access to the VIP lounge"],
         "extra": []
       },
-      {
-        "icon": "",
-        "name": "Active Roleplayer",
-        "badge": "250 In-game hours",
-        "color": "#34d399",
-        "text": "Earned by playing on our server.",
-        "list": ["Perk 1", "Perk 2"],
-        "more": ["Add another perk here"],
-        "extra": [["How to check", "Check yours with /playtime-me."]]
-      }
+
     ]
   },
 
